@@ -1,15 +1,89 @@
 {
- "run_at": "2026-11-28T07:40:31Z",
+ "run_at": "2026-11-28T19:56:50Z",
  "price_date": "2026-11-27",
  "latest_video": "2026-11-27",
  "new_videos": [
   {
-   "title": "h3K7JwY_za4",
-   "video_id": "h3K7JwY_za4",
-   "calls": 0
+   "title": "it's starting",
+   "video_id": "yQZeTqUGleI",
+   "calls": 19
+  },
+  {
+   "title": "WARNING: The Next 10 Days.",
+   "video_id": "Ufx_lTaCwLA",
+   "calls": 6
   }
  ],
- "new_calls": [],
+ "new_calls": [
+  {
+   "ticker": "NVDA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "META",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AAPL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "QQQ",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MRVL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "BE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AMD",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "TSLA",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "LITE",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "GLW",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "DELL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "ENPH",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "SMCI",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "SNDK",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "NET",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "CRWD",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "SAP",
+   "stance": "Neutral"
+  }
+ ],
  "big_moves": [
   {
    "ticker": "MRVL",
@@ -172,8 +246,10 @@
   }
  ],
  "errors": [
-  "No transcript yet: suA21sZrItg",
-  "Gemini limit reached; more videos will be read on the next runs",
+  "No transcript yet: OMG what's HAPPENING? buyin' the dip",
+  "No transcript yet: Survive the Jobpocalypse: Step by Step.",
+  "No transcript yet: The 1962 Crash is Happening AGAIN.",
+  "No transcript yet: Elon Musk NEW Speech JUST left them SPEECHLESS",
   "No price for: HXSCL"
  ],
  "skipped_ids": [
@@ -181,19 +257,30 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
-  "videos page: HTTP 200, 1420287 chars",
+  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.7-flash took 160s; tokens in 49856, out 1, total 50141",
-  "Gemini: no stock talk in h3K7JwY_za4",
-  "read h3K7JwY_za4: 0 calls",
-  "Gemini failed for suA21sZrItg: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for suA21sZrItg: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for suA21sZrItg: ERROR: [youtube] suA21sZrItg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for suA21sZrItg (RuntimeError); will retry",
+  "Gemini failed for wa6K77ohfIc: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for wa6K77ohfIc: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for wa6K77ohfIc: ERROR: [youtube] wa6K77ohfIc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for wa6K77ohfIc (RuntimeError); will retry",
+  "Gemini gemini-3.8-flash took 129s; tokens in 76530, out 784, total 80003",
+  "Gemini transcript OK for yQZeTqUGleI: 2956 chars",
+  "read yQZeTqUGleI: 19 calls",
+  "Gemini gemini-3.7-flash took 111s; tokens in 23258, out 285, total 25218",
+  "Gemini transcript OK for Ufx_lTaCwLA: 1150 chars",
+  "read Ufx_lTaCwLA: 6 calls",
+  "Gemini failed for DO-eWNkpcHs: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for DO-eWNkpcHs: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for DO-eWNkpcHs: ERROR: [youtube] DO-eWNkpcHs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for DO-eWNkpcHs (RuntimeError); will retry",
+  "Gemini failed for AXiZXG365tI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for AXiZXG365tI: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for AXiZXG365tI: ERROR: [youtube] AXiZXG365tI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for AXiZXG365tI (RuntimeError); will retry",
   "Gemini failed for AXzPn8X7nh0: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "Gemini daily/minute limit reached; remaining videos wait for the next run",
-  "filled 1 missing titles",
+  "transcript-api failed for AXzPn8X7nh0: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for AXzPn8X7nh0: ERROR: [youtube] AXzPn8X7nh0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for AXzPn8X7nh0 (RuntimeError); will retry",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d"
  ]
 }
