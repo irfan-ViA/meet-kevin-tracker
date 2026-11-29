@@ -1,127 +1,9 @@
 {
- "run_at": "2026-11-29T07:17:49Z",
+ "run_at": "2026-11-29T20:26:55Z",
  "price_date": "2026-11-27",
  "latest_video": "2026-11-27",
- "new_videos": [
-  {
-   "title": "OMG what's HAPPENING? buyin' the dip",
-   "video_id": "wa6K77ohfIc",
-   "calls": 16
-  },
-  {
-   "title": "Survive the Jobpocalypse: Step by Step.",
-   "video_id": "DO-eWNkpcHs",
-   "calls": 5
-  },
-  {
-   "title": "The 1962 Crash is Happening AGAIN.",
-   "video_id": "AXiZXG365tI",
-   "calls": 7
-  },
-  {
-   "title": "Major Bank *JUST* Collapsed",
-   "video_id": "suA21sZrItg",
-   "calls": 3
-  }
- ],
- "new_calls": [
-  {
-   "ticker": "NVDA",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "META",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "LDI",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "QQQ",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "HOOD",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "TSLA",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "INTC",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "AMZN",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "PLTR",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "JPM",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MU",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "ENPH",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "IBM",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "PTON",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "SNDK",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "HD",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "AXON",
-   "stance": "Bought"
-  },
-  {
-   "ticker": "TXN",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "LOW",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "XRX",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "HPQ",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MP",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "FCNCA",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "C",
-   "stance": "Bearish"
-  }
- ],
+ "new_videos": [],
+ "new_calls": [],
  "big_moves": [
   {
    "ticker": "MRVL",
@@ -294,22 +176,10 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.8-flash took 205s; tokens in 76530, out 692, total 79560",
-  "Gemini transcript OK for wa6K77ohfIc: 2670 chars",
-  "read wa6K77ohfIc: 16 calls",
-  "Gemini gemini-3.8-flash took 244s; tokens in 58278, out 176, total 59542",
-  "Gemini transcript OK for DO-eWNkpcHs: 765 chars",
-  "read DO-eWNkpcHs: 5 calls",
-  "Gemini gemini-3.8-flash took 283s; tokens in 38473, out 331, total 40343",
-  "Gemini transcript OK for AXiZXG365tI: 1161 chars",
-  "read AXiZXG365tI: 7 calls",
   "Gemini failed for AXzPn8X7nh0: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for AXzPn8X7nh0: YouTubeRequestFailed; trying yt-dlp",
+  "transcript-api failed for AXzPn8X7nh0: RequestBlocked; trying yt-dlp",
   "yt-dlp failed for AXzPn8X7nh0: ERROR: [youtube] AXzPn8X7nh0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for AXzPn8X7nh0 (RuntimeError); will retry",
-  "Gemini gemini-3.8-flash took 189s; tokens in 39384, out 252, total 40918",
-  "Gemini transcript OK for suA21sZrItg: 1104 chars",
-  "read suA21sZrItg: 3 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d"
  ]
 }
