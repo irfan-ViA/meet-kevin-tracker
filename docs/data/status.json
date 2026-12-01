@@ -1,15 +1,10 @@
 {
- "run_at": "2026-11-30T08:08:31Z",
- "price_date": "2026-11-27",
+ "run_at": "2026-12-01T01:53:48Z",
+ "price_date": "2026-11-30",
  "latest_video": "2026-11-27",
  "new_videos": [],
  "new_calls": [],
  "big_moves": [
-  {
-   "ticker": "MRVL",
-   "day_pct": 0.0733979989307263,
-   "since_pct": null
-  },
   {
    "ticker": "BE",
    "day_pct": 0.06625678592452111,
@@ -17,7 +12,7 @@
   },
   {
    "ticker": "WDC",
-   "day_pct": 0.0721600293631861,
+   "day_pct": 0.10105782068398894,
    "since_pct": null
   },
   {
@@ -26,8 +21,8 @@
    "since_pct": null
   },
   {
-   "ticker": "TSLA",
-   "day_pct": 0.05224391013837004,
+   "ticker": "GOOGL",
+   "day_pct": 0.07346523130637195,
    "since_pct": null
   },
   {
@@ -42,12 +37,7 @@
   },
   {
    "ticker": "STX",
-   "day_pct": 0.07903372642008777,
-   "since_pct": null
-  },
-  {
-   "ticker": "INTC",
-   "day_pct": 0.05379107765742619,
+   "day_pct": 0.10581564180041592,
    "since_pct": null
   },
   {
@@ -67,7 +57,7 @@
   },
   {
    "ticker": "MU",
-   "day_pct": 0.07600831600831603,
+   "day_pct": 0.06725403817914821,
    "since_pct": null
   },
   {
@@ -81,13 +71,8 @@
    "since_pct": null
   },
   {
-   "ticker": "RRGB",
-   "day_pct": 0.07413249211356465,
-   "since_pct": null
-  },
-  {
    "ticker": "SOXL",
-   "day_pct": 0.1420986883198001,
+   "day_pct": 0.08285479901558657,
    "since_pct": null
   },
   {
@@ -96,18 +81,8 @@
    "since_pct": null
   },
   {
-   "ticker": "QCOM",
-   "day_pct": 0.06290762480730483,
-   "since_pct": null
-  },
-  {
    "ticker": "RKLB",
    "day_pct": 0.08209272649936206,
-   "since_pct": null
-  },
-  {
-   "ticker": "AXON",
-   "day_pct": 0.05955400087450813,
    "since_pct": null
   },
   {
@@ -168,6 +143,8 @@
  "errors": [
   "No transcript yet: Elon Musk NEW Speech JUST left them SPEECHLESS",
   "No transcript yet: Friday's Major Bank Failure was WORSE than Thought.",
+  "No transcript yet: We're Back.",
+  "No transcript yet: SELL STOCKS NOW or buy",
   "No price for: HXSCL"
  ],
  "skipped_ids": [
@@ -178,13 +155,21 @@
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
   "Gemini failed for AXzPn8X7nh0: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for AXzPn8X7nh0: IpBlocked; trying yt-dlp",
-  "yt-dlp failed for AXzPn8X7nh0: ERROR: [youtube] AXzPn8X7nh0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+  "transcript-api failed for AXzPn8X7nh0: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for AXzPn8X7nh0: ERROR: [youtube] AXzPn8X7nh0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for AXzPn8X7nh0 (RuntimeError); will retry",
   "Gemini failed for nrCgxDSiNLc: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for nrCgxDSiNLc: IpBlocked; trying yt-dlp",
-  "yt-dlp failed for nrCgxDSiNLc: ERROR: [youtube] nrCgxDSiNLc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+  "transcript-api failed for nrCgxDSiNLc: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for nrCgxDSiNLc: ERROR: [youtube] nrCgxDSiNLc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for nrCgxDSiNLc (RuntimeError); will retry",
+  "Gemini failed for afc4zrgEee4: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for afc4zrgEee4: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for afc4zrgEee4: ERROR: [youtube] afc4zrgEee4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for afc4zrgEee4 (RuntimeError); will retry",
+  "Gemini failed for IlTHGU-zoj8: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for IlTHGU-zoj8: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for IlTHGU-zoj8: ERROR: [youtube] IlTHGU-zoj8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for IlTHGU-zoj8 (RuntimeError); will retry",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d"
  ]
 }
