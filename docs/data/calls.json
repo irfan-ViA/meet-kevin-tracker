@@ -9358,5 +9358,44 @@
   "at_seconds": 736,
   "what_he_said": "Kevin reports Citigroup's $35 billion risk-weighted asset bookkeeping error and the over $3 billion London subsidiary injection.",
   "link": "https://www.youtube.com/watch?v=suA21sZrItg&t=736s"
+ },
+ {
+  "id": "c721",
+  "ticker": "ALTS",
+  "stance": "Bearish",
+  "owns": "Not stated",
+  "video_date": "2026-12-01",
+  "video_title": "The First Domino *JUST* Fell.",
+  "video_id": "UCoZt1sCgjA",
+  "at": "14:31",
+  "at_seconds": 871,
+  "what_he_said": "He reiterates his warning that ALT5 Sigma would absolutely collapse since it has no product, no income, and debt.",
+  "link": "https://www.youtube.com/watch?v=UCoZt1sCgjA&t=871s"
+ },
+ {
+  "id": "c722",
+  "ticker": "STX",
+  "stance": "Neutral",
+  "owns": "Not stated",
+  "video_date": "2026-12-01",
+  "video_title": "The First Domino *JUST* Fell.",
+  "video_id": "UCoZt1sCgjA",
+  "at": "16:20",
+  "at_seconds": 980,
+  "what_he_said": "He flags Seagate as the next stock to watch, noting it traded up to $568 after-hours following his discussion at $545.",
+  "link": "https://www.youtube.com/watch?v=UCoZt1sCgjA&t=980s"
+ },
+ {
+  "id": "c723",
+  "ticker": "AVGO",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-01",
+  "video_title": "The First Domino *JUST* Fell.",
+  "video_id": "UCoZt1sCgjA",
+  "at": "16:36",
+  "at_seconds": 996,
+  "what_he_said": "He says he previously argued Broadcom would do well and calls its roughly 3-4% gain since then expected for a $1.5 trillion company.",
+  "link": "https://www.youtube.com/watch?v=UCoZt1sCgjA&t=996s"
  }
 ]

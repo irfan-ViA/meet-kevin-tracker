@@ -1,142 +1,222 @@
 {
- "run_at": "2026-12-01T01:53:48Z",
- "price_date": "2026-11-30",
- "latest_video": "2026-11-27",
- "new_videos": [],
- "new_calls": [],
+ "run_at": "2026-12-02T10:47:05Z",
+ "price_date": "2026-12-01",
+ "latest_video": "2026-12-01",
+ "new_videos": [
+  {
+   "title": "The First Domino *JUST* Fell.",
+   "video_id": "UCoZt1sCgjA",
+   "calls": 3
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "AVGO",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "STX",
+   "stance": "Neutral"
+  }
+ ],
  "big_moves": [
   {
-   "ticker": "BE",
-   "day_pct": 0.06625678592452111,
+   "ticker": "AVGO",
+   "day_pct": 0.054147394387912495,
    "since_pct": null
   },
   {
-   "ticker": "WDC",
-   "day_pct": 0.10105782068398894,
+   "ticker": "MRVL",
+   "day_pct": 0.06030497481542807,
+   "since_pct": null
+  },
+  {
+   "ticker": "BE",
+   "day_pct": 0.18085438104147178,
+   "since_pct": null
+  },
+  {
+   "ticker": "AMD",
+   "day_pct": 0.0839683949693768,
+   "since_pct": null
+  },
+  {
+   "ticker": "CRWV",
+   "day_pct": 0.06401167639699756,
    "since_pct": null
   },
   {
    "ticker": "NBIS",
-   "day_pct": 0.05259442287327909,
+   "day_pct": 0.08717088010070295,
    "since_pct": null
   },
   {
-   "ticker": "GOOGL",
-   "day_pct": 0.07346523130637195,
+   "ticker": "HOOD",
+   "day_pct": 0.0652142547972876,
    "since_pct": null
   },
   {
    "ticker": "LITE",
-   "day_pct": 0.07983969113265355,
+   "day_pct": 0.05376402658241641,
+   "since_pct": null
+  },
+  {
+   "ticker": "GLW",
+   "day_pct": 0.08812154696132612,
    "since_pct": null
   },
   {
    "ticker": "DELL",
-   "day_pct": 0.06698983370362876,
+   "day_pct": 0.07493909866017057,
+   "since_pct": null
+  },
+  {
+   "ticker": "VRT",
+   "day_pct": 0.07941834451901575,
    "since_pct": null
   },
   {
    "ticker": "STX",
-   "day_pct": 0.10581564180041592,
+   "day_pct": 0.05333664543373717,
    "since_pct": null
   },
   {
-   "ticker": "APP",
-   "day_pct": 0.05346351761446089,
+   "ticker": "INTC",
+   "day_pct": 0.056418918918918814,
    "since_pct": null
   },
   {
    "ticker": "CBRS",
-   "day_pct": 0.05084745762711851,
+   "day_pct": 0.17286058658095604,
    "since_pct": null
   },
   {
    "ticker": "PLTR",
-   "day_pct": 0.05244819365486886,
+   "day_pct": 0.0722133143298298,
    "since_pct": null
   },
   {
    "ticker": "MU",
-   "day_pct": 0.06725403817914821,
+   "day_pct": 0.059554499898618385,
+   "since_pct": null
+  },
+  {
+   "ticker": "SMCI",
+   "day_pct": 0.0777964676198486,
    "since_pct": null
   },
   {
    "ticker": "NVTS",
-   "day_pct": 0.0676470588235294,
+   "day_pct": 0.11796246648793574,
    "since_pct": null
   },
   {
    "ticker": "PLAY",
-   "day_pct": 0.0659898477157359,
+   "day_pct": -0.08245877061469264,
    "since_pct": null
   },
   {
    "ticker": "SOXL",
-   "day_pct": 0.08285479901558657,
+   "day_pct": 0.15328282828282824,
    "since_pct": null
   },
   {
    "ticker": "IREN",
-   "day_pct": 0.05914396887159534,
+   "day_pct": 0.05977165883143032,
    "since_pct": null
   },
   {
    "ticker": "RKLB",
-   "day_pct": 0.08209272649936206,
-   "since_pct": null
-  },
-  {
-   "ticker": "HTZ",
-   "day_pct": 0.07619047619047614,
-   "since_pct": -0.2466666666666667
-  },
-  {
-   "ticker": "ARM",
-   "day_pct": 0.062163333539718924,
+   "day_pct": 0.07223143541551491,
    "since_pct": null
   },
   {
    "ticker": "CLSK",
-   "day_pct": -0.005791505791505669,
-   "since_pct": -0.16260162601626016
+   "day_pct": 0.056862745098039236,
+   "since_pct": -0.1235772357723578
   },
   {
    "ticker": "BTDR",
-   "day_pct": 0.016393442622950838,
-   "since_pct": -0.22499999999999998
-  },
-  {
-   "ticker": "CORZ",
-   "day_pct": 0.049907578558225474,
-   "since_pct": -0.15914137675795714
+   "day_pct": 0.10985915492957754,
+   "since_pct": -0.015000000000000013
   },
   {
    "ticker": "APLD",
-   "day_pct": 0.05695687550854367,
-   "since_pct": -0.0864978902953587
+   "day_pct": 0.10158501440922185,
+   "since_pct": 0.07524613220815746
   },
   {
    "ticker": "RIOT",
-   "day_pct": 0.06006006006006004,
-   "since_pct": 0.035190615835777095
+   "day_pct": 0.05629314922995232,
+   "since_pct": 0.16656891495601167
+  },
+  {
+   "ticker": "UI",
+   "day_pct": 0.07176933937727581,
+   "since_pct": 0.09280193968783146
+  },
+  {
+   "ticker": "TTWO",
+   "day_pct": 0.013341189343882842,
+   "since_pct": 0.11158302940769116
+  },
+  {
+   "ticker": "COIN",
+   "day_pct": 0.054662688865364295,
+   "since_pct": 0.006613392119040995
+  },
+  {
+   "ticker": "MSTR",
+   "day_pct": 0.07341294783155261,
+   "since_pct": 0.0975578406169666
+  },
+  {
+   "ticker": "PANW",
+   "day_pct": -0.015818397861174338,
+   "since_pct": 0.12489036018447774
+  },
+  {
+   "ticker": "ZS",
+   "day_pct": -0.00986715810489136,
+   "since_pct": 0.12497818879776634
+  },
+  {
+   "ticker": "NVDL",
+   "day_pct": 0.058990760483297766,
+   "since_pct": null
   },
   {
    "ticker": "SVIX",
-   "day_pct": 0.07673716012084597,
-   "since_pct": 0.04028021015761829
+   "day_pct": 0.0780669144981414,
+   "since_pct": 0.18505545826036207
+  },
+  {
+   "ticker": "RDDT",
+   "day_pct": 0.03347280334728042,
+   "since_pct": 0.11311401532221721
+  },
+  {
+   "ticker": "XRX",
+   "day_pct": 0.0869565217391306,
+   "since_pct": 0.0869565217391306
+  },
+  {
+   "ticker": "MP",
+   "day_pct": 0.05627355950457713,
+   "since_pct": 0.09550404914828237
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 13.37,
-   "day_pct": 0.02295332823259355,
+   "price": 13.85,
+   "day_pct": 0.027448071216617187,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 172.17,
-   "day_pct": 0.05244819365486886,
+   "price": 180.55,
+   "day_pct": 0.0722133143298298,
    "stance": "Bearish"
   }
  ],
@@ -145,7 +225,8 @@
   "No transcript yet: Friday's Major Bank Failure was WORSE than Thought.",
   "No transcript yet: We're Back.",
   "No transcript yet: SELL STOCKS NOW or buy",
-  "No price for: HXSCL"
+  "No transcript yet: Santa Green & Marvell Earnings",
+  "No price for: HXSCL, ALTS"
  ],
  "skipped_ids": [
   "PlQk8tOSHWw",
@@ -170,6 +251,14 @@
   "transcript-api failed for IlTHGU-zoj8: RequestBlocked; trying yt-dlp",
   "yt-dlp failed for IlTHGU-zoj8: ERROR: [youtube] IlTHGU-zoj8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for IlTHGU-zoj8 (RuntimeError); will retry",
-  "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d"
+  "Gemini gemini-3.8-flash took 307s; tokens in 43019, out 411, total 46197",
+  "Gemini transcript OK for UCoZt1sCgjA: 1550 chars",
+  "read UCoZt1sCgjA: 3 calls",
+  "Gemini failed for BWfcEVgggfc: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for BWfcEVgggfc: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for BWfcEVgggfc: ERROR: [youtube] BWfcEVgggfc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for BWfcEVgggfc (RuntimeError); will retry",
+  "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
+  "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
 }
