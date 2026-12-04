@@ -1,152 +1,324 @@
 {
- "run_at": "2026-12-03T15:01:16Z",
+ "run_at": "2026-12-04T13:25:57Z",
  "price_date": "2026-12-03",
- "latest_video": "2026-12-01",
- "new_videos": [],
- "new_calls": [],
- "big_moves": [
+ "latest_video": "2026-12-03",
+ "new_videos": [
+  {
+   "title": "SELL STOCKS NOW or buy",
+   "video_id": "IlTHGU-zoj8",
+   "calls": 10
+  },
+  {
+   "title": "Santa Green & Marvell Earnings",
+   "video_id": "BWfcEVgggfc",
+   "calls": 24
+  },
+  {
+   "title": "The Stock Market & Jensen.",
+   "video_id": "wLjIgUSuHrI",
+   "calls": 13
+  },
+  {
+   "title": "Jensen Screwed Us.",
+   "video_id": "RofloZ7-vqM",
+   "calls": 12
+  },
+  {
+   "title": "NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography Breach]",
+   "video_id": "EkH78V3b4tU",
+   "calls": 3
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "NVDA",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "META",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "QQQ",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AVGO",
+   "stance": "Neutral"
+  },
   {
    "ticker": "MRVL",
-   "day_pct": 0.050740644490644415,
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "BE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AMD",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "HOOD",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "MSFT",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "TSLA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "GOOGL",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "LITE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "GLW",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "DELL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "CMG",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "MRNA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "ORCL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "STX",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "CRCL",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "AMZN",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "APP",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MU",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "DIS",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "PTON",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "PLAY",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "CAKE",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "NET",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "UI",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "TGT",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "BABA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MSTR",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "TCEHY",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "LOW",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "IONQ",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "OKTA",
+   "stance": "Neutral"
+  }
+ ],
+ "big_moves": [
+  {
+   "ticker": "AMD",
+   "day_pct": 0.07139268159475698,
    "since_pct": null
   },
   {
    "ticker": "NBIS",
-   "day_pct": 0.07613369820172022,
-   "since_pct": null
-  },
-  {
-   "ticker": "LITE",
-   "day_pct": 0.059882006401961396,
+   "day_pct": 0.1224589523064894,
    "since_pct": null
   },
   {
    "ticker": "DELL",
-   "day_pct": 0.05161696766064683,
-   "since_pct": null
-  },
-  {
-   "ticker": "MRNA",
-   "day_pct": -0.0620172557090275,
+   "day_pct": 0.05328293434131326,
    "since_pct": null
   },
   {
    "ticker": "FTNT",
-   "day_pct": 0.11410984848484862,
+   "day_pct": 0.11323051948051943,
    "since_pct": null
   },
   {
    "ticker": "CRCL",
-   "day_pct": -0.10011907124429453,
+   "day_pct": -0.09486009128795403,
    "since_pct": null
   },
   {
    "ticker": "APP",
-   "day_pct": -0.050263749792835655,
-   "since_pct": null
-  },
-  {
-   "ticker": "S",
-   "day_pct": 0.06320717908700746,
-   "since_pct": null
-  },
-  {
-   "ticker": "CRM",
-   "day_pct": -0.10557779279513435,
+   "day_pct": -0.05099794019461612,
    "since_pct": null
   },
   {
    "ticker": "CSCO",
-   "day_pct": 0.06900630914826489,
+   "day_pct": 0.0751182965299686,
+   "since_pct": null
+  },
+  {
+   "ticker": "MU",
+   "day_pct": 0.0578032271962865,
    "since_pct": null
   },
   {
    "ticker": "IBM",
-   "day_pct": 0.05727064038628993,
+   "day_pct": 0.08711311644106723,
+   "since_pct": null
+  },
+  {
+   "ticker": "NVTS",
+   "day_pct": 0.05939393939393933,
    "since_pct": null
   },
   {
    "ticker": "SNDK",
-   "day_pct": 0.08315754413234155,
+   "day_pct": 0.12268235816587114,
    "since_pct": null
   },
   {
    "ticker": "SOXL",
-   "day_pct": 0.05926365795724453,
+   "day_pct": 0.13111638954869353,
    "since_pct": null
   },
   {
    "ticker": "NET",
-   "day_pct": 0.12128007758045944,
+   "day_pct": 0.13234135402145575,
    "since_pct": null
   },
   {
    "ticker": "CRWD",
-   "day_pct": 0.12998955067920592,
+   "day_pct": 0.13529780564263327,
    "since_pct": null
   },
   {
-   "ticker": "CLSK",
-   "day_pct": -0.06282271944922535,
+   "ticker": "HTZ",
+   "day_pct": -0.05504587155963303,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": -0.09878048780487803,
+   "day_pct": -0.060975609756097504,
+   "since_pct": null
+  },
+  {
+   "ticker": "STM",
+   "day_pct": 0.0578239320273779,
    "since_pct": null
   },
   {
    "ticker": "COIN",
-   "day_pct": -0.09000925069380195,
-   "since_pct": -0.0964453017360154
+   "day_pct": -0.09916743755781687,
+   "since_pct": -0.10553871589969699
   },
   {
    "ticker": "MSTR",
-   "day_pct": -0.15317137072764087,
-   "since_pct": -0.08601285347043708
+   "day_pct": -0.15493628676908422,
+   "since_pct": -0.08791773778920309
   },
   {
    "ticker": "PANW",
-   "day_pct": 0.14869741460279795,
-   "since_pct": 0.3149421384715503
+   "day_pct": 0.14170250630283276,
+   "since_pct": 0.30693489517018935
   },
   {
    "ticker": "ZS",
-   "day_pct": 0.13329433079187747,
-   "since_pct": 0.30978450532193325
+   "day_pct": 0.14271155733373586,
+   "since_pct": 0.3206682952364335
   },
   {
    "ticker": "SVIX",
-   "day_pct": -0.0240500240500241,
-   "since_pct": 0.18447168709865736
+   "day_pct": -0.00240500240500241,
+   "since_pct": 0.2107413893753649
+  },
+  {
+   "ticker": "XRX",
+   "day_pct": -0.12328767123287665,
+   "since_pct": -0.0724637681159419
   },
   {
    "ticker": "MP",
-   "day_pct": -0.008722358722358825,
-   "since_pct": 0.12664060318346815
+   "day_pct": 0.02751842751842748,
+   "since_pct": 0.1678302150237363
+  },
+  {
+   "ticker": "IONQ",
+   "day_pct": 0.20319555401180978,
+   "since_pct": 0.24202223019003233
+  },
+  {
+   "ticker": "OKTA",
+   "day_pct": 0.1037843491489967,
+   "since_pct": 0.12550901687027327
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 13.435,
-   "day_pct": -0.02503628447024664,
+   "price": 13.48,
+   "day_pct": -0.021770682148040565,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 182.8,
-   "day_pct": -0.0056570931244560585,
+   "price": 181.77,
+   "day_pct": -0.011259791122715357,
    "stance": "Bearish"
   }
  ],
  "errors": [
   "No transcript yet: We're Back.",
-  "No transcript yet: SELL STOCKS NOW or buy",
-  "No transcript yet: Santa Green & Marvell Earnings",
-  "No transcript yet: The Stock Market & Jensen.",
-  "No transcript yet: Jensen Screwed Us.",
-  "No transcript yet: Jensen Testifies.",
   "No price for: HXSCL, ALTS"
  ],
  "skipped_ids": [
@@ -157,29 +329,24 @@
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
   "Gemini failed for afc4zrgEee4: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for afc4zrgEee4: VideoUnplayable; trying yt-dlp",
-  "yt-dlp failed for afc4zrgEee4: ERROR: [youtube] afc4zrgEee4: Video unavailable. This content isn’t available.",
+  "transcript-api failed for afc4zrgEee4: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for afc4zrgEee4: ERROR: [youtube] afc4zrgEee4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for afc4zrgEee4 (RuntimeError); will retry",
-  "Gemini failed for IlTHGU-zoj8: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for IlTHGU-zoj8: VideoUnplayable; trying yt-dlp",
-  "yt-dlp failed for IlTHGU-zoj8: ERROR: [youtube] IlTHGU-zoj8: Video unavailable. This content isn’t available.",
-  "transcript not ready for IlTHGU-zoj8 (RuntimeError); will retry",
-  "Gemini failed for BWfcEVgggfc: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for BWfcEVgggfc: VideoUnplayable; trying yt-dlp",
-  "yt-dlp failed for BWfcEVgggfc: ERROR: [youtube] BWfcEVgggfc: Video unavailable. This content isn’t available.",
-  "transcript not ready for BWfcEVgggfc (RuntimeError); will retry",
-  "Gemini failed for wLjIgUSuHrI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for wLjIgUSuHrI: VideoUnplayable; trying yt-dlp",
-  "yt-dlp failed for wLjIgUSuHrI: ERROR: [youtube] wLjIgUSuHrI: Video unavailable. This content isn’t available.",
-  "transcript not ready for wLjIgUSuHrI (RuntimeError); will retry",
-  "Gemini failed for RofloZ7-vqM: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for RofloZ7-vqM: VideoUnplayable; trying yt-dlp",
-  "yt-dlp failed for RofloZ7-vqM: ERROR: [youtube] RofloZ7-vqM: Video unavailable. This content isn’t available.",
-  "transcript not ready for RofloZ7-vqM (RuntimeError); will retry",
-  "Gemini failed for EEy0N9HwZgo: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for EEy0N9HwZgo: VideoUnplayable; trying yt-dlp",
-  "yt-dlp failed for EEy0N9HwZgo: ERROR: [youtube] EEy0N9HwZgo: Video unavailable. This content isn’t available.",
-  "transcript not ready for EEy0N9HwZgo (RuntimeError); will retry",
+  "Gemini gemini-3.7-flash took 77s; tokens in 53291, out 474, total 56236",
+  "Gemini transcript OK for IlTHGU-zoj8: 1975 chars",
+  "read IlTHGU-zoj8: 10 calls",
+  "Gemini gemini-3.8-flash took 235s; tokens in 76530, out 1484, total 78014",
+  "Gemini transcript OK for BWfcEVgggfc: 5627 chars",
+  "read BWfcEVgggfc: 24 calls",
+  "Gemini gemini-3.8-flash took 47s; tokens in 76530, out 593, total 78749",
+  "Gemini transcript OK for wLjIgUSuHrI: 2508 chars",
+  "read wLjIgUSuHrI: 13 calls",
+  "Gemini gemini-3.8-flash took 89s; tokens in 51210, out 724, total 54133",
+  "Gemini transcript OK for RofloZ7-vqM: 2955 chars",
+  "read RofloZ7-vqM: 12 calls",
+  "Gemini gemini-3.8-flash took 169s; tokens in 37161, out 279, total 39541",
+  "Gemini transcript OK for EkH78V3b4tU: 1208 chars",
+  "read EkH78V3b4tU: 3 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
