@@ -1,252 +1,172 @@
 {
- "run_at": "2026-12-08T01:55:08Z",
- "price_date": "2026-12-07",
- "latest_video": "2026-12-04",
- "new_videos": [],
- "new_calls": [],
- "big_moves": [
+ "run_at": "2026-12-08T23:30:42Z",
+ "price_date": "2026-12-08",
+ "latest_video": "2026-12-08",
+ "new_videos": [
+  {
+   "title": "BACK FROM VACATION: GREEN BABY",
+   "video_id": "gU_BWBtrafw",
+   "calls": 15
+  },
+  {
+   "title": "Jensen *Indictment* | The Nvidia Situation is WORSENING",
+   "video_id": "UX6YN8XmRHw",
+   "calls": 13
+  },
+  {
+   "title": "Ah F**K.... Elon......",
+   "video_id": "OonYW--7ddA",
+   "calls": 9
+  }
+ ],
+ "new_calls": [
   {
    "ticker": "NVDA",
-   "day_pct": -0.07810320781032076,
-   "since_pct": null
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "META",
+   "stance": "Bullish"
   },
   {
    "ticker": "AVGO",
-   "day_pct": -0.07817949314112993,
-   "since_pct": null
-  },
-  {
-   "ticker": "MRVL",
-   "day_pct": -0.059089501393620236,
-   "since_pct": null
-  },
-  {
-   "ticker": "GEV",
-   "day_pct": -0.06681800354175826,
-   "since_pct": null
+   "stance": "Neutral"
   },
   {
    "ticker": "BE",
-   "day_pct": -0.05136895853508239,
-   "since_pct": null
+   "stance": "Neutral"
   },
   {
-   "ticker": "AMD",
-   "day_pct": -0.08011336989988382,
-   "since_pct": null
+   "ticker": "TSLA",
+   "stance": "Bullish"
   },
   {
-   "ticker": "CRWV",
-   "day_pct": -0.12229952398388866,
-   "since_pct": null
-  },
-  {
-   "ticker": "NBIS",
-   "day_pct": -0.11493252067914661,
-   "since_pct": null
-  },
-  {
-   "ticker": "HOOD",
-   "day_pct": -0.05655737704918029,
-   "since_pct": null
-  },
-  {
-   "ticker": "LITE",
-   "day_pct": -0.05675437451031595,
-   "since_pct": null
-  },
-  {
-   "ticker": "GLW",
-   "day_pct": -0.056006018557217985,
-   "since_pct": null
+   "ticker": "GOOGL",
+   "stance": "Bearish"
   },
   {
    "ticker": "DELL",
-   "day_pct": -0.05585092243075118,
-   "since_pct": null
+   "stance": "Neutral"
   },
   {
-   "ticker": "VRT",
-   "day_pct": -0.06811326262527972,
-   "since_pct": null
-  },
-  {
-   "ticker": "F",
-   "day_pct": 0.05830388692579502,
-   "since_pct": null
-  },
-  {
-   "ticker": "ORCL",
-   "day_pct": -0.09443773795152755,
-   "since_pct": null
-  },
-  {
-   "ticker": "FTNT",
-   "day_pct": 0.08305991007412805,
-   "since_pct": null
-  },
-  {
-   "ticker": "STX",
-   "day_pct": -0.06630679571593123,
-   "since_pct": null
-  },
-  {
-   "ticker": "INTC",
-   "day_pct": -0.07215350459879488,
-   "since_pct": null
-  },
-  {
-   "ticker": "CBRS",
-   "day_pct": -0.17706787471686325,
-   "since_pct": null
-  },
-  {
-   "ticker": "OPEN",
-   "day_pct": -0.0512820512820511,
-   "since_pct": null
+   "ticker": "MRNA",
+   "stance": "Bullish"
   },
   {
    "ticker": "S",
-   "day_pct": 0.1997742663656885,
-   "since_pct": null
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "JPM",
+   "stance": "Bearish"
   },
   {
    "ticker": "SMCI",
-   "day_pct": -0.053991515618974084,
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "PTON",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "PLAY",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "NET",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "CRWD",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "UI",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "ANET",
+   "stance": "Neutral"
+  }
+ ],
+ "big_moves": [
+  {
+   "ticker": "FTNT",
+   "day_pct": 0.09599738701823157,
    "since_pct": null
   },
   {
-   "ticker": "NVTS",
-   "day_pct": -0.07437070938215107,
+   "ticker": "APP",
+   "day_pct": 0.11397285626156695,
    "since_pct": null
   },
   {
-   "ticker": "SOXL",
-   "day_pct": -0.1978160436791263,
+   "ticker": "CSCO",
+   "day_pct": 0.05757411424439618,
    "since_pct": null
   },
   {
-   "ticker": "SMH",
-   "day_pct": -0.060489801138180144,
+   "ticker": "IBM",
+   "day_pct": 0.06755446135481957,
    "since_pct": null
   },
   {
-   "ticker": "IREN",
-   "day_pct": -0.11165644171779143,
+   "ticker": "HPE",
+   "day_pct": 0.07300432112804178,
    "since_pct": null
-  },
-  {
-   "ticker": "RKLB",
-   "day_pct": -0.06984866123399303,
-   "since_pct": null
-  },
-  {
-   "ticker": "ARM",
-   "day_pct": -0.10154205867616772,
-   "since_pct": null
-  },
-  {
-   "ticker": "CLSK",
-   "day_pct": -0.11408199643493766,
-   "since_pct": null
-  },
-  {
-   "ticker": "BTDR",
-   "day_pct": -0.16363636363636358,
-   "since_pct": null
-  },
-  {
-   "ticker": "CORZ",
-   "day_pct": -0.07357594936708856,
-   "since_pct": null
-  },
-  {
-   "ticker": "STM",
-   "day_pct": -0.05109326193663544,
-   "since_pct": null
-  },
-  {
-   "ticker": "APLD",
-   "day_pct": -0.10389610389610393,
-   "since_pct": null
-  },
-  {
-   "ticker": "RIOT",
-   "day_pct": -0.08721215090641843,
-   "since_pct": null
-  },
-  {
-   "ticker": "COIN",
-   "day_pct": -0.06223043746149104,
-   "since_pct": -0.16120143290162592
-  },
-  {
-   "ticker": "MSTR",
-   "day_pct": -0.09244644870349472,
-   "since_pct": -0.17223650385604106
   },
   {
    "ticker": "PANW",
-   "day_pct": 0.010175142343746613,
-   "since_pct": 0.3202331437625556
+   "day_pct": 0.03508810475897528,
+   "since_pct": 0.3329655094360977
   },
   {
    "ticker": "ZS",
-   "day_pct": -0.01919075144508675,
-   "since_pct": 0.2953236782411446
-  },
-  {
-   "ticker": "NVDL",
-   "day_pct": -0.15843023255813948,
-   "since_pct": null
+   "day_pct": 0.049333576775607124,
+   "since_pct": 0.2535334147618218
   },
   {
    "ticker": "PATH",
-   "day_pct": -0.08501314636283963,
-   "since_pct": -0.11824324324324331
+   "day_pct": 0.0029069767441860517,
+   "since_pct": -0.12584459459459463
   },
   {
    "ticker": "SVIX",
-   "day_pct": -0.0713596914175505,
-   "since_pct": 0.1243432574430825
+   "day_pct": 0.041095890410958846,
+   "since_pct": 0.10916520723876255
   },
   {
-   "ticker": "MP",
-   "day_pct": -0.05164992826398862,
-   "since_pct": 0.10751186819324188
+   "ticker": "XRX",
+   "day_pct": -0.05346666666666666,
+   "since_pct": 0.028840579710144976
   },
   {
    "ticker": "IONQ",
-   "day_pct": -0.10536951501154745,
-   "since_pct": 0.11115095016134813
+   "day_pct": -0.005126561999359236,
+   "since_pct": 0.11330225887414835
   },
   {
    "ticker": "OKTA",
-   "day_pct": -0.016195029504242564,
-   "since_pct": 0.10728136513476816
+   "day_pct": 0.07056625467088229,
+   "since_pct": 0.08333333333333326
   },
   {
-   "ticker": "LRCX",
-   "day_pct": -0.06845548497202991,
-   "since_pct": 0.0
-  },
-  {
-   "ticker": "HUT",
-   "day_pct": -0.0796887159533074,
-   "since_pct": 0.0
+   "ticker": "TTD",
+   "day_pct": 0.08174770965468636,
+   "since_pct": 0.025384101536406023
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 12.94,
-   "day_pct": -0.04005934718100901,
+   "price": 13.08,
+   "day_pct": 0.030732860520094718,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 177.92,
-   "day_pct": -0.021180612862408688,
+   "price": 184.42,
+   "day_pct": 0.03863482766388815,
    "stance": "Bearish"
   }
  ],
@@ -260,6 +180,15 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
+  "Gemini gemini-3.7-flash took 70s; tokens in 76530, out 677, total 79637",
+  "Gemini transcript OK for gU_BWBtrafw: 2845 chars",
+  "read gU_BWBtrafw: 15 calls",
+  "Gemini gemini-3.8-flash took 109s; tokens in 55911, out 620, total 58177",
+  "Gemini transcript OK for UX6YN8XmRHw: 2478 chars",
+  "read UX6YN8XmRHw: 13 calls",
+  "Gemini gemini-3.8-flash took 41s; tokens in 43137, out 479, total 45218",
+  "Gemini transcript OK for OonYW--7ddA: 1928 chars",
+  "read OonYW--7ddA: 9 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
