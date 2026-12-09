@@ -1,98 +1,13 @@
 {
- "run_at": "2026-12-08T23:30:42Z",
+ "run_at": "2026-12-09T11:11:19Z",
  "price_date": "2026-12-08",
  "latest_video": "2026-12-08",
- "new_videos": [
-  {
-   "title": "BACK FROM VACATION: GREEN BABY",
-   "video_id": "gU_BWBtrafw",
-   "calls": 15
-  },
-  {
-   "title": "Jensen *Indictment* | The Nvidia Situation is WORSENING",
-   "video_id": "UX6YN8XmRHw",
-   "calls": 13
-  },
-  {
-   "title": "Ah F**K.... Elon......",
-   "video_id": "OonYW--7ddA",
-   "calls": 9
-  }
- ],
- "new_calls": [
-  {
-   "ticker": "NVDA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "META",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "AVGO",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "BE",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "TSLA",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "GOOGL",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "DELL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MRNA",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "S",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "JPM",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "SMCI",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "PTON",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "PLAY",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "NET",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "CRWD",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "UI",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "ANET",
-   "stance": "Neutral"
-  }
- ],
+ "new_videos": [],
+ "new_calls": [],
  "big_moves": [
   {
    "ticker": "FTNT",
-   "day_pct": 0.09599738701823157,
+   "day_pct": 0.09602707999287374,
    "since_pct": null
   },
   {
@@ -137,8 +52,8 @@
   },
   {
    "ticker": "XRX",
-   "day_pct": -0.05346666666666666,
-   "since_pct": 0.028840579710144976
+   "day_pct": -0.053333333333333344,
+   "since_pct": 0.02898550724637694
   },
   {
    "ticker": "IONQ",
@@ -180,15 +95,6 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.7-flash took 70s; tokens in 76530, out 677, total 79637",
-  "Gemini transcript OK for gU_BWBtrafw: 2845 chars",
-  "read gU_BWBtrafw: 15 calls",
-  "Gemini gemini-3.8-flash took 109s; tokens in 55911, out 620, total 58177",
-  "Gemini transcript OK for UX6YN8XmRHw: 2478 chars",
-  "read UX6YN8XmRHw: 13 calls",
-  "Gemini gemini-3.8-flash took 41s; tokens in 43137, out 479, total 45218",
-  "Gemini transcript OK for OonYW--7ddA: 1928 chars",
-  "read OonYW--7ddA: 9 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
