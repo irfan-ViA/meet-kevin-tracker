@@ -1,465 +1,162 @@
 {
- "run_at": "2026-12-11T05:49:20Z",
- "price_date": "2026-12-10",
+ "run_at": "2026-12-12T05:49:00Z",
+ "price_date": "2026-12-11",
  "latest_video": "2026-12-10",
- "new_videos": [
-  {
-   "title": "well then...",
-   "video_id": "V_JGGLLJllc",
-   "calls": 20
-  },
-  {
-   "title": "The Stock Market Crash Resumes.",
-   "video_id": "5hGmTgGonhE",
-   "calls": 24
-  },
-  {
-   "title": "The UNTHINKABLE is About to Happen to Stocks (Emergency Update)",
-   "video_id": "DLXD36Rx5tw",
-   "calls": 8
-  }
- ],
- "new_calls": [
-  {
-   "ticker": "NVDA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "META",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "QQQ",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "AVGO",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MRVL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "BE",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "TLT",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "AMD",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "HOOD",
-   "stance": "Bought"
-  },
-  {
-   "ticker": "TSLA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "GLW",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "DELL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "CMG",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MRNA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "INTC",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "APP",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "OPEN",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "S",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "PLTR",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "CRM",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "JPM",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MU",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "PLAY",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "CAKE",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "ABNB",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "INTU",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "HTZ",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "COST",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "MP",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "NFLX",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "SNOW",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "JBLU",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "SIX",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "VOO",
-   "stance": "Neutral"
-  }
- ],
+ "new_videos": [],
+ "new_calls": [],
  "big_moves": [
   {
-   "ticker": "NVDA",
-   "day_pct": -0.05458515283842791,
+   "ticker": "META",
+   "day_pct": 0.05852095974373972,
    "since_pct": null
   },
   {
    "ticker": "LDI",
-   "day_pct": -0.10256410256410253,
+   "day_pct": -0.07792207792207795,
    "since_pct": null
   },
   {
-   "ticker": "MRVL",
-   "day_pct": -0.05660254743956339,
-   "since_pct": null
-  },
-  {
-   "ticker": "GEV",
-   "day_pct": -0.06706766106083695,
-   "since_pct": null
-  },
-  {
-   "ticker": "BE",
-   "day_pct": -0.06859858463763624,
-   "since_pct": null
-  },
-  {
-   "ticker": "WDC",
-   "day_pct": -0.05832698654480828,
-   "since_pct": null
-  },
-  {
-   "ticker": "AMD",
-   "day_pct": -0.06943017014959474,
-   "since_pct": null
-  },
-  {
-   "ticker": "SOFI",
-   "day_pct": -0.05101275318829701,
+   "ticker": "AVGO",
+   "day_pct": 0.08721254571375447,
    "since_pct": null
   },
   {
    "ticker": "CRWV",
-   "day_pct": -0.0641244141457179,
+   "day_pct": -0.07238788982472111,
    "since_pct": null
   },
   {
    "ticker": "NBIS",
-   "day_pct": -0.0986914394166416,
-   "since_pct": null
-  },
-  {
-   "ticker": "HOOD",
-   "day_pct": -0.06926698049764612,
-   "since_pct": null
-  },
-  {
-   "ticker": "LITE",
-   "day_pct": -0.051525865916034475,
-   "since_pct": null
-  },
-  {
-   "ticker": "GLW",
-   "day_pct": -0.06884158142106722,
+   "day_pct": -0.06583176327163909,
    "since_pct": null
   },
   {
    "ticker": "DELL",
-   "day_pct": -0.06785119064433198,
+   "day_pct": -0.0884572259765447,
    "since_pct": null
   },
   {
-   "ticker": "VRT",
-   "day_pct": -0.07874398746149269,
+   "ticker": "NOW",
+   "day_pct": -0.05503439649781117,
    "since_pct": null
   },
   {
-   "ticker": "TEM",
-   "day_pct": -0.12369477911646587,
-   "since_pct": null
-  },
-  {
-   "ticker": "STX",
-   "day_pct": -0.061998066627007686,
-   "since_pct": null
-  },
-  {
-   "ticker": "CRCL",
-   "day_pct": -0.05945059450594503,
-   "since_pct": null
-  },
-  {
-   "ticker": "INTC",
-   "day_pct": -0.07419635099913113,
-   "since_pct": null
-  },
-  {
-   "ticker": "CBRS",
-   "day_pct": -0.05027353329560458,
-   "since_pct": null
-  },
-  {
-   "ticker": "OPEN",
-   "day_pct": -0.11538461538461542,
+   "ticker": "MU",
+   "day_pct": 0.06619045606323182,
    "since_pct": null
   },
   {
    "ticker": "DUOL",
-   "day_pct": -0.0586021505376344,
-   "since_pct": null
-  },
-  {
-   "ticker": "SMCI",
-   "day_pct": -0.06284038542103054,
-   "since_pct": null
-  },
-  {
-   "ticker": "NVTS",
-   "day_pct": -0.058663028649385995,
-   "since_pct": null
-  },
-  {
-   "ticker": "TOST",
-   "day_pct": -0.07637503562268466,
-   "since_pct": null
-  },
-  {
-   "ticker": "SNDK",
-   "day_pct": -0.08552772425604793,
-   "since_pct": null
-  },
-  {
-   "ticker": "ETSY",
-   "day_pct": -0.0879148093115405,
+   "day_pct": 0.05577765086617159,
    "since_pct": null
   },
   {
    "ticker": "PLAY",
-   "day_pct": -0.06858054226475274,
+   "day_pct": -0.06506849315068497,
    "since_pct": null
   },
   {
    "ticker": "SOXL",
-   "day_pct": -0.1522884882108183,
+   "day_pct": 0.10373036649214651,
    "since_pct": null
   },
   {
    "ticker": "NET",
-   "day_pct": -0.053575514874141916,
+   "day_pct": -0.06479886360201892,
    "since_pct": null
   },
   {
-   "ticker": "CAT",
-   "day_pct": -0.07770452450119147,
+   "ticker": "IREN",
+   "day_pct": -0.12227074235807855,
    "since_pct": null
   },
   {
-   "ticker": "SMH",
-   "day_pct": -0.05110611345694871,
+   "ticker": "UAL",
+   "day_pct": 0.10807635829662243,
    "since_pct": null
   },
   {
-   "ticker": "QCOM",
-   "day_pct": -0.0559731627011244,
+   "ticker": "AAL",
+   "day_pct": 0.0930626057529611,
    "since_pct": null
   },
   {
-   "ticker": "FUN",
-   "day_pct": -0.05722070844686644,
+   "ticker": "HTZ",
+   "day_pct": 0.10042735042735029,
    "since_pct": null
   },
   {
-   "ticker": "AXON",
-   "day_pct": -0.05999024152232246,
+   "ticker": "DAL",
+   "day_pct": 0.06761477045908193,
    "since_pct": null
   },
   {
-   "ticker": "ARM",
-   "day_pct": -0.055976169790244446,
-   "since_pct": null
-  },
-  {
-   "ticker": "HPE",
-   "day_pct": -0.07189819724284197,
+   "ticker": "CLSK",
+   "day_pct": -0.10623781676413258,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": -0.07816711590296499,
-   "since_pct": null
-  },
-  {
-   "ticker": "TSM",
-   "day_pct": -0.05028849251676781,
-   "since_pct": null
-  },
-  {
-   "ticker": "CORZ",
-   "day_pct": -0.06334459459459463,
-   "since_pct": null
-  },
-  {
-   "ticker": "STM",
-   "day_pct": -0.05283289505139854,
+   "day_pct": -0.13157894736842102,
    "since_pct": null
   },
   {
    "ticker": "APLD",
-   "day_pct": -0.10804597701149421,
+   "day_pct": -0.08376288659793829,
    "since_pct": null
   },
   {
    "ticker": "RIOT",
-   "day_pct": -0.056673728813559365,
-   "since_pct": null
-  },
-  {
-   "ticker": "TTWO",
-   "day_pct": -0.061161698058292746,
-   "since_pct": null
-  },
-  {
-   "ticker": "COIN",
-   "day_pct": -0.06332060713288012,
+   "day_pct": -0.07523862998315556,
    "since_pct": null
   },
   {
    "ticker": "MSTR",
-   "day_pct": -0.08231098430813122,
+   "day_pct": -0.06482201150318667,
    "since_pct": null
-  },
-  {
-   "ticker": "NVDL",
-   "day_pct": -0.11142587346553345,
-   "since_pct": null
-  },
-  {
-   "ticker": "SVIX",
-   "day_pct": -0.1413881748071979,
-   "since_pct": null
-  },
-  {
-   "ticker": "TXN",
-   "day_pct": -0.05177140447068729,
-   "since_pct": -0.04278871740287382
-  },
-  {
-   "ticker": "XRX",
-   "day_pct": -0.1728395061728395,
-   "since_pct": -0.02898550724637672
   },
   {
    "ticker": "HPQ",
-   "day_pct": -0.05657344905175177,
-   "since_pct": -0.08709175738724717
+   "day_pct": -0.03270868824531514,
+   "since_pct": -0.11695178849144627
   },
   {
-   "ticker": "MP",
-   "day_pct": -0.06300025819777944,
-   "since_pct": 0.013404077073443155
+   "ticker": "FCNCA",
+   "day_pct": -0.014948048902348243,
+   "since_pct": -0.11104669887278573
   },
   {
-   "ticker": "IONQ",
-   "day_pct": -0.06683245259558601,
-   "since_pct": 0.07637145930441025
-  },
-  {
-   "ticker": "OKTA",
-   "day_pct": -0.0588799386267741,
-   "since_pct": -0.048477797168896664
-  },
-  {
-   "ticker": "LRCX",
-   "day_pct": -0.07224076778635502,
-   "since_pct": -0.09480916030534348
+   "ticker": "ASML",
+   "day_pct": 0.05300679224705496,
+   "since_pct": -0.007737937809347506
   },
   {
    "ticker": "HUT",
-   "day_pct": -0.05232837253960643,
-   "since_pct": 0.0015220700152205335
+   "day_pct": -0.05572441742654499,
+   "since_pct": -0.054287163876205025
   },
   {
-   "ticker": "TTD",
-   "day_pct": -0.06495176848874606,
-   "since_pct": -0.02872411489645965
+   "ticker": "SNOW",
+   "day_pct": -0.05150506460503235,
+   "since_pct": -0.05150506460503235
   },
   {
-   "ticker": "BX",
-   "day_pct": -0.05456991507609521,
-   "since_pct": -0.07745323268788973
+   "ticker": "JBLU",
+   "day_pct": 0.14687499999999987,
+   "since_pct": 0.14687499999999987
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 12.65,
-   "day_pct": -0.05101275318829701,
+   "price": 12.74,
+   "day_pct": 0.007114624505928813,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 180.87,
-   "day_pct": -0.04001910726606861,
+   "price": 179.83,
+   "day_pct": -0.005749986177917776,
    "stance": "Bearish"
   }
  ],
@@ -471,17 +168,24 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
-  "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.7-flash took 28s; tokens in 76530, out 819, total 79518",
-  "Gemini transcript OK for V_JGGLLJllc: 2995 chars",
-  "read V_JGGLLJllc: 20 calls",
-  "Gemini gemini-3.8-flash took 32s; tokens in 76530, out 1117, total 79139",
-  "Gemini transcript OK for 5hGmTgGonhE: 4130 chars",
-  "read 5hGmTgGonhE: 24 calls",
-  "Gemini gemini-3.7-flash took 29s; tokens in 65591, out 532, total 68612",
-  "Gemini transcript OK for DLXD36Rx5tw: 2362 chars",
-  "read DLXD36Rx5tw: 8 calls",
+  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
+  "videos page: HTTP 200, 1443447 chars",
+  "watch page W7kGc3RzpDM: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page DLXD36Rx5tw: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page -6l9j7431kM: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page 8dM7PMkYHnc: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page FejhvoqHO3s: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page OonYW--7ddA: no date (3232 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page UX6YN8XmRHw: no date (3232 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page Zzcr9IICcc0: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page C5YY9jr2gv0: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page zzBBWzF1LVs: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page KTWsGgTx93c: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page EkH78V3b4tU: no date (3232 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page RofloZ7-vqM: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page UCoZt1sCgjA: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "watch page IlTHGU-zoj8: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
+  "feed: 0 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
