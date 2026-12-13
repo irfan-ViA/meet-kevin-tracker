@@ -1,9 +1,138 @@
 {
- "run_at": "2026-12-12T05:49:00Z",
+ "run_at": "2026-12-13T04:20:37Z",
  "price_date": "2026-12-11",
- "latest_video": "2026-12-10",
- "new_videos": [],
- "new_calls": [],
+ "latest_video": "2026-12-12",
+ "new_videos": [
+  {
+   "title": "Stock Market: The Last Catalyst",
+   "video_id": "jh7NmSAP4s0",
+   "calls": 25
+  },
+  {
+   "title": "liquidated.",
+   "video_id": "W7kGc3RzpDM",
+   "calls": 6
+  },
+  {
+   "title": "OpenAI is Collapsing.",
+   "video_id": "_kehORy5wEU",
+   "calls": 8
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "NVDA",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "META",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "LDI",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "QQQ",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AVGO",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "BE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "RKT",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "AMD",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "CRWV",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "NBIS",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "MSFT",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "TSLA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "GOOGL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "LITE",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "DELL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "EBAY",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "ORCL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "APP",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "S",
+   "stance": "Bought"
+  },
+  {
+   "ticker": "MU",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "ENPH",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "DIS",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "CAKE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "INTU",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "GME",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "RBLX",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "RH",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MDTK",
+   "stance": "Neutral"
+  }
+ ],
  "big_moves": [
   {
    "ticker": "META",
@@ -144,6 +273,16 @@
    "ticker": "JBLU",
    "day_pct": 0.14687499999999987,
    "since_pct": 0.14687499999999987
+  },
+  {
+   "ticker": "GME",
+   "day_pct": -0.1755846214823622,
+   "since_pct": 0.0
+  },
+  {
+   "ticker": "RH",
+   "day_pct": -0.2260775603313725,
+   "since_pct": 0.0
   }
  ],
  "watchlist": [
@@ -168,24 +307,17 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
-  "videos page: HTTP 200, 1443447 chars",
-  "watch page W7kGc3RzpDM: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page DLXD36Rx5tw: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page -6l9j7431kM: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page 8dM7PMkYHnc: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page FejhvoqHO3s: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page OonYW--7ddA: no date (3232 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page UX6YN8XmRHw: no date (3232 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page Zzcr9IICcc0: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page C5YY9jr2gv0: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page zzBBWzF1LVs: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page KTWsGgTx93c: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page EkH78V3b4tU: no date (3232 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page RofloZ7-vqM: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page UCoZt1sCgjA: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "watch page IlTHGU-zoj8: no date (3233 chars) near: '<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\\n<html>\\n<head><m'",
-  "feed: 0 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
+  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
+  "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
+  "Gemini gemini-3.7-flash took 59s; tokens in 76530, out 1005, total 79456",
+  "Gemini transcript OK for jh7NmSAP4s0: 3720 chars",
+  "read jh7NmSAP4s0: 25 calls",
+  "Gemini gemini-3.8-flash took 32s; tokens in 48090, out 263, total 49708",
+  "Gemini transcript OK for W7kGc3RzpDM: 962 chars",
+  "read W7kGc3RzpDM: 6 calls",
+  "Gemini gemini-3.7-flash took 20s; tokens in 21722, out 243, total 23078",
+  "Gemini transcript OK for _kehORy5wEU: 1079 chars",
+  "read _kehORy5wEU: 8 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
