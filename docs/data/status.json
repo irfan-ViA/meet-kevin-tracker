@@ -1,138 +1,9 @@
 {
- "run_at": "2026-12-13T04:20:37Z",
+ "run_at": "2026-12-14T03:44:53Z",
  "price_date": "2026-12-11",
  "latest_video": "2026-12-12",
- "new_videos": [
-  {
-   "title": "Stock Market: The Last Catalyst",
-   "video_id": "jh7NmSAP4s0",
-   "calls": 25
-  },
-  {
-   "title": "liquidated.",
-   "video_id": "W7kGc3RzpDM",
-   "calls": 6
-  },
-  {
-   "title": "OpenAI is Collapsing.",
-   "video_id": "_kehORy5wEU",
-   "calls": 8
-  }
- ],
- "new_calls": [
-  {
-   "ticker": "NVDA",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "META",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "LDI",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "QQQ",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "AVGO",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "BE",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "RKT",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "AMD",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "CRWV",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "NBIS",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "MSFT",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "TSLA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "GOOGL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "LITE",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "DELL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "EBAY",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "ORCL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "APP",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "S",
-   "stance": "Bought"
-  },
-  {
-   "ticker": "MU",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "ENPH",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "DIS",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "CAKE",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "INTU",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "GME",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "RBLX",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "RH",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MDTK",
-   "stance": "Neutral"
-  }
- ],
+ "new_videos": [],
+ "new_calls": [],
  "big_moves": [
   {
    "ticker": "META",
@@ -309,15 +180,6 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.7-flash took 59s; tokens in 76530, out 1005, total 79456",
-  "Gemini transcript OK for jh7NmSAP4s0: 3720 chars",
-  "read jh7NmSAP4s0: 25 calls",
-  "Gemini gemini-3.8-flash took 32s; tokens in 48090, out 263, total 49708",
-  "Gemini transcript OK for W7kGc3RzpDM: 962 chars",
-  "read W7kGc3RzpDM: 6 calls",
-  "Gemini gemini-3.7-flash took 20s; tokens in 21722, out 243, total 23078",
-  "Gemini transcript OK for _kehORy5wEU: 1079 chars",
-  "read _kehORy5wEU: 8 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
  ]
