@@ -1,9 +1,152 @@
 {
- "run_at": "2026-12-15T10:00:45Z",
+ "run_at": "2026-12-16T05:53:56Z",
  "price_date": "2026-12-14",
- "latest_video": "2026-12-12",
- "new_videos": [],
- "new_calls": [],
+ "latest_video": "2026-12-15",
+ "new_videos": [
+  {
+   "title": "Stock Market: A LUTNICK'in week.",
+   "video_id": "WQy6xkwdmb0",
+   "calls": 8
+  },
+  {
+   "title": "The Debt Collapse is Coming Due | Stocks are NOT Prepared.",
+   "video_id": "jXmH4PNBKms",
+   "calls": 11
+  },
+  {
+   "title": "Stock Market: Anthropic Lockups & Oracle's Bottom",
+   "video_id": "zNHFkkK6s1w",
+   "calls": 32
+  },
+  {
+   "title": "The UNTHINKABLE is About to Happen to Housing.",
+   "video_id": "atln6cb8CDM",
+   "calls": 4
+  },
+  {
+   "title": "going to zero...",
+   "video_id": "2tRjQD1WKLI",
+   "calls": 7
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "NVDA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "META",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "QQQ",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AVGO",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "MRVL",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "LEN",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "RKT",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "AMD",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "BRK-B",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "TSLA",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "LITE",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "ORCL",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "AMZN",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "OPEN",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "CRM",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "PLAY",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "NET",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "ADBE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "BABA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MGK",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "JBLU",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "RH",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "IEP",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "LSCC",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "GNRC",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "CTRI",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MNRO",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "CVI",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AEP",
+   "stance": "Neutral"
+  }
+ ],
  "big_moves": [
   {
    "ticker": "CMG",
@@ -79,6 +222,16 @@
    "ticker": "RH",
    "day_pct": -0.09913124418243868,
    "since_pct": -0.09913124418243868
+  },
+  {
+   "ticker": "CTRI",
+   "day_pct": 0.07255369928400945,
+   "since_pct": null
+  },
+  {
+   "ticker": "MNRO",
+   "day_pct": -0.06195965417867444,
+   "since_pct": null
   }
  ],
  "watchlist": [
@@ -96,9 +249,7 @@
   }
  ],
  "errors": [
-  "No transcript yet: Stock Market: A LUTNICK'in week.",
-  "No transcript yet: The Debt Collapse is Coming Due | Stocks are NOT Prepared.",
-  "No price for: HXSCL, ALTS"
+  "No price for: HXSCL, ALTS, DBRN, TMHC"
  ],
  "skipped_ids": [
   "PlQk8tOSHWw",
@@ -107,15 +258,24 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini failed for WQy6xkwdmb0: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for WQy6xkwdmb0: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for WQy6xkwdmb0: ERROR: [youtube] WQy6xkwdmb0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for WQy6xkwdmb0 (RuntimeError); will retry",
-  "Gemini failed for jXmH4PNBKms: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for jXmH4PNBKms: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for jXmH4PNBKms: ERROR: [youtube] jXmH4PNBKms: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for jXmH4PNBKms (RuntimeError); will retry",
+  "Gemini gemini-3.8-flash took 29s; tokens in 76530, out 440, total 78545",
+  "Gemini transcript OK for WQy6xkwdmb0: 1759 chars",
+  "read WQy6xkwdmb0: 8 calls",
+  "Gemini gemini-3.8-flash took 29s; tokens in 42890, out 514, total 45128",
+  "Gemini transcript OK for jXmH4PNBKms: 2177 chars",
+  "read jXmH4PNBKms: 11 calls",
+  "Gemini gemini-3.8-flash took 69s; tokens in 76530, out 1705, total 80330",
+  "Gemini transcript OK for zNHFkkK6s1w: 6880 chars",
+  "read zNHFkkK6s1w: 32 calls",
+  "Gemini gemini-3.8-flash took 111s; tokens in 26170, out 155, total 27594",
+  "Gemini transcript OK for atln6cb8CDM: 720 chars",
+  "read atln6cb8CDM: 4 calls",
+  "Gemini gemini-3.8-flash took 271s; tokens in 30797, out 367, total 32650",
+  "Gemini transcript OK for 2tRjQD1WKLI: 1449 chars",
+  "read 2tRjQD1WKLI: 7 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
-  "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d"
+  "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
+  "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
+  "price TMHC failed: 'close'"
  ]
 }
