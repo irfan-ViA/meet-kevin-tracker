@@ -1,226 +1,302 @@
 {
- "run_at": "2026-12-17T05:44:15Z",
- "price_date": "2026-12-16",
+ "run_at": "2026-12-17T17:54:04Z",
+ "price_date": "2026-12-17",
  "latest_video": "2026-12-15",
  "new_videos": [],
  "new_calls": [],
  "big_moves": [
   {
-   "ticker": "LDI",
-   "day_pct": -0.09615384615384603,
+   "ticker": "NVDA",
+   "day_pct": 0.10374756651524986,
+   "since_pct": null
+  },
+  {
+   "ticker": "AVGO",
+   "day_pct": 0.06324165465232334,
    "since_pct": null
   },
   {
    "ticker": "MRVL",
-   "day_pct": 0.06697506033789224,
-   "since_pct": null
-  },
-  {
-   "ticker": "GEV",
-   "day_pct": 0.08625523960575521,
+   "day_pct": 0.09330819981149863,
    "since_pct": null
   },
   {
    "ticker": "BE",
-   "day_pct": 0.07779524023349804,
+   "day_pct": 0.11230288511613362,
    "since_pct": null
   },
   {
    "ticker": "WDC",
-   "day_pct": 0.11061438242431976,
+   "day_pct": 0.08647211040828062,
    "since_pct": null
   },
   {
    "ticker": "AMD",
-   "day_pct": 0.09297962913970981,
+   "day_pct": 0.09257344042248872,
+   "since_pct": null
+  },
+  {
+   "ticker": "SOFI",
+   "day_pct": 0.056761268781302165,
    "since_pct": null
   },
   {
    "ticker": "CRWV",
-   "day_pct": 0.14354995150339467,
+   "day_pct": 0.07824427480916052,
    "since_pct": null
   },
   {
    "ticker": "NBIS",
-   "day_pct": 0.09150403178684141,
+   "day_pct": 0.09273019271948613,
+   "since_pct": null
+  },
+  {
+   "ticker": "HOOD",
+   "day_pct": 0.09846594427244582,
    "since_pct": null
   },
   {
    "ticker": "LITE",
-   "day_pct": 0.0771596500820122,
+   "day_pct": 0.09044492735232534,
    "since_pct": null
   },
   {
    "ticker": "GLW",
-   "day_pct": 0.06484469544171034,
+   "day_pct": 0.05625532720901605,
    "since_pct": null
   },
   {
    "ticker": "DELL",
-   "day_pct": 0.08179684880992277,
+   "day_pct": 0.08201115587232732,
    "since_pct": null
   },
   {
    "ticker": "VRT",
-   "day_pct": 0.07674473903221979,
+   "day_pct": 0.05868713079004029,
+   "since_pct": null
+  },
+  {
+   "ticker": "MRNA",
+   "day_pct": 0.2226826065299099,
    "since_pct": null
   },
   {
    "ticker": "TEM",
-   "day_pct": 0.06301220178473876,
+   "day_pct": 0.11341442521843415,
+   "since_pct": null
+  },
+  {
+   "ticker": "ORCL",
+   "day_pct": 0.07089396904465395,
    "since_pct": null
   },
   {
    "ticker": "STX",
-   "day_pct": 0.11135914155358417,
+   "day_pct": 0.09475632532243283,
+   "since_pct": null
+  },
+  {
+   "ticker": "CRCL",
+   "day_pct": 0.09131662982068289,
+   "since_pct": null
+  },
+  {
+   "ticker": "INTC",
+   "day_pct": 0.0805237651444548,
    "since_pct": null
   },
   {
    "ticker": "CBRS",
-   "day_pct": 0.17105625401486657,
+   "day_pct": 0.09152887704725332,
    "since_pct": null
   },
   {
-   "ticker": "MU",
-   "day_pct": 0.07874767914323377,
+   "ticker": "OPEN",
+   "day_pct": 0.10295081967213116,
+   "since_pct": null
+  },
+  {
+   "ticker": "PLTR",
+   "day_pct": 0.054352864013992086,
    "since_pct": null
   },
   {
    "ticker": "SMCI",
-   "day_pct": 0.09246088193456603,
+   "day_pct": 0.07877604166666674,
+   "since_pct": null
+  },
+  {
+   "ticker": "NVTS",
+   "day_pct": 0.10621387283237005,
    "since_pct": null
   },
   {
    "ticker": "SNDK",
-   "day_pct": 0.11866261398176303,
+   "day_pct": 0.058363221388979314,
    "since_pct": null
   },
   {
    "ticker": "PLAY",
-   "day_pct": 0.07438016528925617,
+   "day_pct": 0.056938461538461604,
    "since_pct": null
   },
   {
    "ticker": "SOXL",
-   "day_pct": 0.19309887193098874,
+   "day_pct": 0.22246662958843144,
    "since_pct": null
   },
   {
    "ticker": "SMH",
-   "day_pct": 0.055447043312661926,
+   "day_pct": 0.07101714127090597,
+   "since_pct": null
+  },
+  {
+   "ticker": "IREN",
+   "day_pct": 0.09275834011391382,
    "since_pct": null
   },
   {
    "ticker": "QCOM",
-   "day_pct": 0.07692834634881507,
+   "day_pct": 0.05855225494561411,
    "since_pct": null
   },
   {
-   "ticker": "RKLB",
-   "day_pct": -0.05664679059978961,
-   "since_pct": null
-  },
-  {
-   "ticker": "HTZ",
-   "day_pct": 0.07048458149779724,
+   "ticker": "FUN",
+   "day_pct": 0.0710093896713615,
    "since_pct": null
   },
   {
    "ticker": "ARM",
-   "day_pct": 0.091728458194835,
+   "day_pct": 0.11730780490661052,
+   "since_pct": null
+  },
+  {
+   "ticker": "HPE",
+   "day_pct": 0.06311992786293952,
+   "since_pct": null
+  },
+  {
+   "ticker": "CLSK",
+   "day_pct": 0.12219730941704032,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": 0.05693950177935947,
+   "day_pct": 0.05343434343434339,
    "since_pct": null
   },
   {
    "ticker": "TSM",
-   "day_pct": 0.05037648467282052,
+   "day_pct": 0.0649820035992803,
    "since_pct": null
   },
   {
    "ticker": "STM",
-   "day_pct": 0.09709709709709724,
+   "day_pct": 0.056797445255474255,
    "since_pct": null
   },
   {
    "ticker": "APLD",
-   "day_pct": 0.06075216972034725,
+   "day_pct": 0.07499999999999996,
+   "since_pct": null
+  },
+  {
+   "ticker": "RIOT",
+   "day_pct": 0.0570489844683395,
+   "since_pct": null
+  },
+  {
+   "ticker": "COIN",
+   "day_pct": 0.06797966963151203,
    "since_pct": null
   },
   {
    "ticker": "MSTR",
-   "day_pct": -0.055144467935165586,
+   "day_pct": 0.09285847473429043,
    "since_pct": null
   },
   {
    "ticker": "NVDL",
-   "day_pct": 0.06769596199524952,
+   "day_pct": 0.210789766407119,
+   "since_pct": null
+  },
+  {
+   "ticker": "SVIX",
+   "day_pct": 0.07084548104956268,
    "since_pct": null
   },
   {
    "ticker": "TXN",
-   "day_pct": 0.054894996911673655,
+   "day_pct": 0.051745590280319,
    "since_pct": null
   },
   {
    "ticker": "XRX",
-   "day_pct": -0.06779661016949146,
+   "day_pct": 0.24545454545454537,
    "since_pct": null
   },
   {
-   "ticker": "LRCX",
-   "day_pct": 0.07940678460909667,
-   "since_pct": -0.059185750636132295
+   "ticker": "IONQ",
+   "day_pct": 0.06998331664998325,
+   "since_pct": null
   },
   {
-   "ticker": "BX",
-   "day_pct": -0.002299273429596238,
-   "since_pct": -0.10994420741713151
+   "ticker": "ASML",
+   "day_pct": 0.050919170189400065,
+   "since_pct": 0.05577133789247002
+  },
+  {
+   "ticker": "LRCX",
+   "day_pct": 0.07413317466327674,
+   "since_pct": 0.01055979643765892
+  },
+  {
+   "ticker": "HUT",
+   "day_pct": 0.05856643356643354,
+   "since_pct": 0.024014882462370934
   },
   {
    "ticker": "ANET",
-   "day_pct": 0.07155606887862254,
-   "since_pct": 0.05417828736700758
+   "day_pct": 0.05717505266767908,
+   "since_pct": 0.11445098646834007
   },
   {
    "ticker": "IEP",
-   "day_pct": -0.15517241379310343,
-   "since_pct": -0.36363636363636365
+   "day_pct": 0.08928571428571419,
+   "since_pct": -0.3068181818181819
   },
   {
    "ticker": "LSCC",
-   "day_pct": 0.08467459762071372,
-   "since_pct": 0.109159510798855
+   "day_pct": 0.06788856304985336,
+   "since_pct": 0.18445875618006768
   },
   {
    "ticker": "GNRC",
-   "day_pct": 0.06524601355634663,
-   "since_pct": 0.06524601355634663
+   "day_pct": 0.03412680247196165,
+   "since_pct": 0.10159945384502866
   },
   {
-   "ticker": "CTRI",
-   "day_pct": 0.07942238267148016,
-   "since_pct": 0.07942238267148016
+   "ticker": "CVI",
+   "day_pct": 0.060644614079728765,
+   "since_pct": 0.01337115072933548
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 11.98,
-   "day_pct": -0.004983388704318803,
+   "price": 12.66,
+   "day_pct": 0.056761268781302165,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 182.96,
-   "day_pct": 0.028096201393571496,
+   "price": 192.9044,
+   "day_pct": 0.054352864013992086,
    "stance": "Bearish"
   }
  ],
  "errors": [
+  "No transcript yet: LUTNICK CHIP TESTIMONY | Jensen Nvidia",
   "No price for: HXSCL, ALTS, DBRN, TMHC"
  ],
  "skipped_ids": [
@@ -230,6 +306,10 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
+  "Gemini failed for XAlqP3H0vtI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for XAlqP3H0vtI: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for XAlqP3H0vtI: ERROR: [youtube] XAlqP3H0vtI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for XAlqP3H0vtI (RuntimeError); will retry",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
