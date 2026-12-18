@@ -1,302 +1,320 @@
 {
- "run_at": "2026-12-17T17:54:04Z",
+ "run_at": "2026-12-18T05:11:59Z",
  "price_date": "2026-12-17",
- "latest_video": "2026-12-15",
- "new_videos": [],
- "new_calls": [],
+ "latest_video": "2026-12-17",
+ "new_videos": [
+  {
+   "title": "LUTNICK CHIP TESTIMONY | Jensen Nvidia",
+   "video_id": "XAlqP3H0vtI",
+   "calls": 3
+  },
+  {
+   "title": "Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market",
+   "video_id": "OqxGWzwke4k",
+   "calls": 6
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "NVDA",
+   "stance": "Bullish"
+  },
+  {
+   "ticker": "QQQ",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MRVL",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "AMD",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "LITE",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "MRNA",
+   "stance": "Bought"
+  },
+  {
+   "ticker": "BABA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "LSCC",
+   "stance": "Bought"
+  }
+ ],
  "big_moves": [
   {
    "ticker": "NVDA",
-   "day_pct": 0.10374756651524986,
+   "day_pct": 0.11753731343283591,
+   "since_pct": null
+  },
+  {
+   "ticker": "LDI",
+   "day_pct": -0.09615384615384603,
    "since_pct": null
   },
   {
    "ticker": "AVGO",
-   "day_pct": 0.06324165465232334,
+   "day_pct": 0.07865698125762455,
    "since_pct": null
   },
   {
    "ticker": "MRVL",
-   "day_pct": 0.09330819981149863,
+   "day_pct": 0.11021049324536603,
+   "since_pct": null
+  },
+  {
+   "ticker": "GEV",
+   "day_pct": 0.08625523960575521,
    "since_pct": null
   },
   {
    "ticker": "BE",
-   "day_pct": 0.11230288511613362,
+   "day_pct": 0.07779524023349804,
    "since_pct": null
   },
   {
    "ticker": "WDC",
-   "day_pct": 0.08647211040828062,
+   "day_pct": 0.09266820011500854,
+   "since_pct": null
+  },
+  {
+   "ticker": "LEN",
+   "day_pct": -0.054912054912054975,
    "since_pct": null
   },
   {
    "ticker": "AMD",
-   "day_pct": 0.09257344042248872,
-   "since_pct": null
-  },
-  {
-   "ticker": "SOFI",
-   "day_pct": 0.056761268781302165,
+   "day_pct": 0.11603036637693931,
    "since_pct": null
   },
   {
    "ticker": "CRWV",
-   "day_pct": 0.07824427480916052,
+   "day_pct": 0.14354995150339467,
    "since_pct": null
   },
   {
    "ticker": "NBIS",
-   "day_pct": 0.09273019271948613,
+   "day_pct": 0.09150403178684141,
    "since_pct": null
   },
   {
-   "ticker": "HOOD",
-   "day_pct": 0.09846594427244582,
+   "ticker": "GOOGL",
+   "day_pct": 0.05233082706766923,
    "since_pct": null
   },
   {
    "ticker": "LITE",
-   "day_pct": 0.09044492735232534,
+   "day_pct": 0.0771596500820122,
    "since_pct": null
   },
   {
    "ticker": "GLW",
-   "day_pct": 0.05625532720901605,
+   "day_pct": 0.06061180035988256,
    "since_pct": null
   },
   {
    "ticker": "DELL",
-   "day_pct": 0.08201115587232732,
+   "day_pct": 0.08179684880992277,
    "since_pct": null
   },
   {
    "ticker": "VRT",
-   "day_pct": 0.05868713079004029,
-   "since_pct": null
-  },
-  {
-   "ticker": "MRNA",
-   "day_pct": 0.2226826065299099,
+   "day_pct": 0.07674473903221979,
    "since_pct": null
   },
   {
    "ticker": "TEM",
-   "day_pct": 0.11341442521843415,
+   "day_pct": 0.06301220178473876,
    "since_pct": null
   },
   {
    "ticker": "ORCL",
-   "day_pct": 0.07089396904465395,
+   "day_pct": 0.06751467710371828,
    "since_pct": null
   },
   {
    "ticker": "STX",
-   "day_pct": 0.09475632532243283,
-   "since_pct": null
-  },
-  {
-   "ticker": "CRCL",
-   "day_pct": 0.09131662982068289,
+   "day_pct": 0.1113891042356756,
    "since_pct": null
   },
   {
    "ticker": "INTC",
-   "day_pct": 0.0805237651444548,
+   "day_pct": 0.09207828518173344,
    "since_pct": null
   },
   {
    "ticker": "CBRS",
-   "day_pct": 0.09152887704725332,
+   "day_pct": 0.17105625401486657,
    "since_pct": null
   },
   {
-   "ticker": "OPEN",
-   "day_pct": 0.10295081967213116,
-   "since_pct": null
-  },
-  {
-   "ticker": "PLTR",
-   "day_pct": 0.054352864013992086,
+   "ticker": "MU",
+   "day_pct": 0.072363087591514,
    "since_pct": null
   },
   {
    "ticker": "SMCI",
-   "day_pct": 0.07877604166666674,
-   "since_pct": null
-  },
-  {
-   "ticker": "NVTS",
-   "day_pct": 0.10621387283237005,
+   "day_pct": 0.10416666666666674,
    "since_pct": null
   },
   {
    "ticker": "SNDK",
-   "day_pct": 0.058363221388979314,
+   "day_pct": 0.11866261398176303,
    "since_pct": null
   },
   {
    "ticker": "PLAY",
-   "day_pct": 0.056938461538461604,
+   "day_pct": 0.07438016528925617,
    "since_pct": null
   },
   {
    "ticker": "SOXL",
-   "day_pct": 0.22246662958843144,
+   "day_pct": 0.25417130144605116,
    "since_pct": null
   },
   {
    "ticker": "SMH",
-   "day_pct": 0.07101714127090597,
-   "since_pct": null
-  },
-  {
-   "ticker": "IREN",
-   "day_pct": 0.09275834011391382,
+   "day_pct": 0.08325429688403596,
    "since_pct": null
   },
   {
    "ticker": "QCOM",
-   "day_pct": 0.05855225494561411,
+   "day_pct": 0.06869791997964492,
    "since_pct": null
   },
   {
    "ticker": "FUN",
-   "day_pct": 0.0710093896713615,
+   "day_pct": 0.07276995305164324,
+   "since_pct": null
+  },
+  {
+   "ticker": "RKLB",
+   "day_pct": -0.05664679059978961,
+   "since_pct": null
+  },
+  {
+   "ticker": "AXON",
+   "day_pct": 0.059624821099979686,
+   "since_pct": null
+  },
+  {
+   "ticker": "HTZ",
+   "day_pct": 0.07048458149779724,
    "since_pct": null
   },
   {
    "ticker": "ARM",
-   "day_pct": 0.11730780490661052,
-   "since_pct": null
-  },
-  {
-   "ticker": "HPE",
-   "day_pct": 0.06311992786293952,
-   "since_pct": null
-  },
-  {
-   "ticker": "CLSK",
-   "day_pct": 0.12219730941704032,
+   "day_pct": 0.091728458194835,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": 0.05343434343434339,
+   "day_pct": 0.05693950177935947,
    "since_pct": null
   },
   {
    "ticker": "TSM",
-   "day_pct": 0.0649820035992803,
+   "day_pct": 0.07099580083983215,
    "since_pct": null
   },
   {
    "ticker": "STM",
-   "day_pct": 0.056797445255474255,
+   "day_pct": 0.06021897810218957,
    "since_pct": null
   },
   {
    "ticker": "APLD",
-   "day_pct": 0.07499999999999996,
-   "since_pct": null
-  },
-  {
-   "ticker": "RIOT",
-   "day_pct": 0.0570489844683395,
-   "since_pct": null
-  },
-  {
-   "ticker": "COIN",
-   "day_pct": 0.06797966963151203,
+   "day_pct": 0.06075216972034725,
    "since_pct": null
   },
   {
    "ticker": "MSTR",
-   "day_pct": 0.09285847473429043,
+   "day_pct": 0.09640126794704451,
    "since_pct": null
   },
   {
    "ticker": "NVDL",
-   "day_pct": 0.210789766407119,
-   "since_pct": null
-  },
-  {
-   "ticker": "SVIX",
-   "day_pct": 0.07084548104956268,
+   "day_pct": 0.06769596199524952,
    "since_pct": null
   },
   {
    "ticker": "TXN",
-   "day_pct": 0.051745590280319,
+   "day_pct": 0.06448071433799307,
    "since_pct": null
   },
   {
    "ticker": "XRX",
-   "day_pct": 0.24545454545454537,
-   "since_pct": null
-  },
-  {
-   "ticker": "IONQ",
-   "day_pct": 0.06998331664998325,
+   "day_pct": 0.30909090909090886,
    "since_pct": null
   },
   {
    "ticker": "ASML",
-   "day_pct": 0.050919170189400065,
-   "since_pct": 0.05577133789247002
+   "day_pct": 0.050200833421088165,
+   "since_pct": 0.05504968451278969
   },
   {
    "ticker": "LRCX",
-   "day_pct": 0.07413317466327674,
-   "since_pct": 0.01055979643765892
-  },
-  {
-   "ticker": "HUT",
-   "day_pct": 0.05856643356643354,
-   "since_pct": 0.024014882462370934
+   "day_pct": 0.07994807161789375,
+   "since_pct": 0.016030534351145098
   },
   {
    "ticker": "ANET",
-   "day_pct": 0.05717505266767908,
-   "since_pct": 0.11445098646834007
+   "day_pct": 0.07155606887862254,
+   "since_pct": 0.05417828736700758
   },
   {
    "ticker": "IEP",
-   "day_pct": 0.08928571428571419,
-   "since_pct": -0.3068181818181819
+   "day_pct": 0.09183673469387754,
+   "since_pct": -0.30519480519480513
   },
   {
    "ticker": "LSCC",
-   "day_pct": 0.06788856304985336,
-   "since_pct": 0.18445875618006768
+   "day_pct": 0.06369501466275662,
+   "since_pct": 0.1798074421025242
   },
   {
    "ticker": "GNRC",
-   "day_pct": 0.03412680247196165,
-   "since_pct": 0.10159945384502866
+   "day_pct": 0.041748683909361484,
+   "since_pct": 0.10971863266201787
+  },
+  {
+   "ticker": "CTRI",
+   "day_pct": 0.07942238267148016,
+   "since_pct": 0.07942238267148016
+  },
+  {
+   "ticker": "MNRO",
+   "day_pct": 0.08382352941176485,
+   "since_pct": 0.052857142857142936
   },
   {
    "ticker": "CVI",
-   "day_pct": 0.060644614079728765,
-   "since_pct": 0.01337115072933548
+   "day_pct": 0.05046649703138262,
+   "since_pct": 0.00364667747163705
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 12.66,
-   "day_pct": 0.056761268781302165,
+   "price": 11.98,
+   "day_pct": -0.004983388704318803,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 192.9044,
-   "day_pct": 0.054352864013992086,
+   "price": 182.96,
+   "day_pct": 0.028096201393571496,
    "stance": "Bearish"
   }
  ],
  "errors": [
-  "No transcript yet: LUTNICK CHIP TESTIMONY | Jensen Nvidia",
   "No price for: HXSCL, ALTS, DBRN, TMHC"
  ],
  "skipped_ids": [
@@ -306,10 +324,12 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini failed for XAlqP3H0vtI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for XAlqP3H0vtI: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for XAlqP3H0vtI: ERROR: [youtube] XAlqP3H0vtI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for XAlqP3H0vtI (RuntimeError); will retry",
+  "Gemini gemini-3.8-flash took 170s; tokens in 76530, out 186, total 76716",
+  "Gemini transcript OK for XAlqP3H0vtI: 784 chars",
+  "read XAlqP3H0vtI: 3 calls",
+  "Gemini gemini-3.8-flash took 116s; tokens in 53331, out 281, total 55400",
+  "Gemini transcript OK for OqxGWzwke4k: 1078 chars",
+  "read OqxGWzwke4k: 6 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
