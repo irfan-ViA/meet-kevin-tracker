@@ -1,152 +1,172 @@
 {
- "run_at": "2026-12-18T17:40:48Z",
+ "run_at": "2026-12-19T05:01:04Z",
  "price_date": "2026-12-18",
  "latest_video": "2026-12-17",
  "new_videos": [],
  "new_calls": [],
  "big_moves": [
   {
-   "ticker": "WDC",
-   "day_pct": -0.05145699023761274,
+   "ticker": "LDI",
+   "day_pct": 0.07120743034055721,
    "since_pct": null
   },
   {
    "ticker": "CRWV",
-   "day_pct": 0.05929083510947497,
+   "day_pct": 0.07556675062972285,
+   "since_pct": null
+  },
+  {
+   "ticker": "TMUS",
+   "day_pct": 0.05419222903885501,
    "since_pct": null
   },
   {
    "ticker": "FTNT",
-   "day_pct": 0.05928237129485181,
+   "day_pct": 0.057610875863606026,
    "since_pct": null
   },
   {
    "ticker": "APP",
-   "day_pct": 0.06811011375755438,
+   "day_pct": 0.09249466761464631,
+   "since_pct": null
+  },
+  {
+   "ticker": "OPEN",
+   "day_pct": 0.15999999999999992,
    "since_pct": null
   },
   {
    "ticker": "S",
-   "day_pct": 0.06151902682470367,
-   "since_pct": null
-  },
-  {
-   "ticker": "CSCO",
-   "day_pct": 0.05134962466059734,
+   "day_pct": 0.06082345601996253,
    "since_pct": null
   },
   {
    "ticker": "MU",
-   "day_pct": -0.07610983822007178,
+   "day_pct": -0.06215326641932517,
    "since_pct": null
   },
   {
-   "ticker": "DUOL",
-   "day_pct": 0.05227087931234764,
-   "since_pct": null
-  },
-  {
-   "ticker": "PTON",
-   "day_pct": 0.05089285714285707,
-   "since_pct": null
-  },
-  {
-   "ticker": "SNDK",
-   "day_pct": -0.08461936820300364,
+   "ticker": "NVTS",
+   "day_pct": 0.05613577023498695,
    "since_pct": null
   },
   {
    "ticker": "PLAY",
-   "day_pct": 0.14736070381231658,
+   "day_pct": 0.15689149560117288,
    "since_pct": null
   },
   {
-   "ticker": "RRGB",
-   "day_pct": 0.07272727272727275,
+   "ticker": "IREN",
+   "day_pct": 0.07505686125852917,
    "since_pct": null
   },
   {
    "ticker": "CRWD",
-   "day_pct": 0.0616756532559104,
+   "day_pct": 0.05823309829946077,
+   "since_pct": null
+  },
+  {
+   "ticker": "RKLB",
+   "day_pct": 0.056035242290748855,
    "since_pct": null
   },
   {
    "ticker": "AXON",
-   "day_pct": 0.052483056366223746,
+   "day_pct": 0.06319191529389068,
+   "since_pct": null
+  },
+  {
+   "ticker": "CLSK",
+   "day_pct": 0.08374384236453203,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": 0.06699346405228757,
+   "day_pct": 0.12091503267973858,
    "since_pct": null
   },
   {
    "ticker": "CORZ",
-   "day_pct": 0.07511312217194566,
+   "day_pct": 0.08235294117647052,
+   "since_pct": null
+  },
+  {
+   "ticker": "APLD",
+   "day_pct": 0.059585492227979264,
    "since_pct": null
   },
   {
    "ticker": "ZS",
-   "day_pct": 0.06262318247740861,
+   "day_pct": 0.05778885128853495,
    "since_pct": null
   },
   {
    "ticker": "RDDT",
-   "day_pct": 0.0677409728439271,
+   "day_pct": 0.07271461255346656,
+   "since_pct": null
+  },
+  {
+   "ticker": "MP",
+   "day_pct": 0.05753012048192763,
    "since_pct": null
   },
   {
    "ticker": "IONQ",
-   "day_pct": 0.08442057488653565,
+   "day_pct": 0.11104387291981843,
    "since_pct": null
   },
   {
+   "ticker": "OKTA",
+   "day_pct": 0.052216007895850014,
+   "since_pct": null
+  },
+  {
+   "ticker": "HUT",
+   "day_pct": 0.0644570286475683,
+   "since_pct": 0.08083882969727707
+  },
+  {
    "ticker": "TTD",
-   "day_pct": 0.05078391274710281,
-   "since_pct": 0.029726118904475518
+   "day_pct": 0.05657805044308106,
+   "since_pct": 0.035404141616566465
   },
   {
    "ticker": "ANET",
-   "day_pct": 0.035007056038603546,
-   "since_pct": 0.17425885755603754
+   "day_pct": 0.029726407793508436,
+   "since_pct": 0.16826774093585373
   },
   {
    "ticker": "IEP",
-   "day_pct": 0.05841121495327095,
-   "since_pct": -0.26461038961038963
+   "day_pct": 0.29439252336448596,
+   "since_pct": -0.10064935064935066
   },
   {
    "ticker": "LSCC",
-   "day_pct": 0.03418614909572115,
-   "since_pct": 0.22014051522248246
+   "day_pct": 0.020566828407587057,
+   "since_pct": 0.2040723393182411
   },
   {
    "ticker": "GNRC",
-   "day_pct": 0.03862547787493975,
-   "since_pct": 0.15258204515531282
+   "day_pct": 0.0223228017752779,
+   "since_pct": 0.13449066172526458
   },
   {
    "ticker": "CTRI",
-   "day_pct": 0.01589242053789741,
-   "since_pct": 0.125
-  },
-  {
-   "ticker": "MNRO",
-   "day_pct": 0.08683853459972868,
-   "since_pct": 0.14428571428571435
+   "day_pct": 0.019152404237978926,
+   "since_pct": 0.12861010830324915
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 13.065,
-   "day_pct": 0.03608247422680422,
+   "price": 13.13,
+   "day_pct": 0.04123711340206193,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 204.21,
-   "day_pct": 0.04830595482546207,
+   "price": 204.26,
+   "day_pct": 0.04856262833675551,
    "stance": "Bearish"
   }
  ],
