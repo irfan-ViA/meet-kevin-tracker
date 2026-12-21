@@ -1,172 +1,112 @@
 {
- "run_at": "2026-12-21T05:27:29Z",
- "price_date": "2026-12-18",
+ "run_at": "2026-12-21T21:01:27Z",
+ "price_date": "2026-12-21",
  "latest_video": "2026-12-17",
  "new_videos": [],
  "new_calls": [],
  "big_moves": [
   {
-   "ticker": "LDI",
-   "day_pct": 0.07120743034055721,
+   "ticker": "NBIS",
+   "day_pct": -0.06397758312140911,
    "since_pct": null
   },
   {
-   "ticker": "CRWV",
-   "day_pct": 0.07556675062972285,
+   "ticker": "F",
+   "day_pct": 0.053541315345699836,
    "since_pct": null
   },
   {
-   "ticker": "TMUS",
-   "day_pct": 0.05419222903885501,
+   "ticker": "TEM",
+   "day_pct": 0.05183872396987166,
    "since_pct": null
   },
   {
-   "ticker": "FTNT",
-   "day_pct": 0.057610875863606026,
-   "since_pct": null
-  },
-  {
-   "ticker": "APP",
-   "day_pct": 0.09249466761464631,
-   "since_pct": null
-  },
-  {
-   "ticker": "OPEN",
-   "day_pct": 0.15999999999999992,
-   "since_pct": null
-  },
-  {
-   "ticker": "S",
-   "day_pct": 0.06082345601996253,
-   "since_pct": null
-  },
-  {
-   "ticker": "MU",
-   "day_pct": -0.06215326641932517,
-   "since_pct": null
-  },
-  {
-   "ticker": "NVTS",
-   "day_pct": 0.05613577023498695,
-   "since_pct": null
-  },
-  {
-   "ticker": "PLAY",
-   "day_pct": 0.15689149560117288,
-   "since_pct": null
-  },
-  {
-   "ticker": "IREN",
-   "day_pct": 0.07505686125852917,
-   "since_pct": null
-  },
-  {
-   "ticker": "CRWD",
-   "day_pct": 0.05823309829946077,
-   "since_pct": null
-  },
-  {
-   "ticker": "RKLB",
-   "day_pct": 0.056035242290748855,
-   "since_pct": null
-  },
-  {
-   "ticker": "AXON",
-   "day_pct": 0.06319191529389068,
+   "ticker": "NET",
+   "day_pct": 0.060667502601179146,
    "since_pct": null
   },
   {
    "ticker": "CLSK",
-   "day_pct": 0.08374384236453203,
+   "day_pct": -0.07090909090909081,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": 0.12091503267973858,
+   "day_pct": -0.09037900874635574,
    "since_pct": null
   },
   {
    "ticker": "CORZ",
-   "day_pct": 0.08235294117647052,
+   "day_pct": -0.053511705685618804,
    "since_pct": null
   },
   {
    "ticker": "APLD",
-   "day_pct": 0.059585492227979264,
-   "since_pct": null
-  },
-  {
-   "ticker": "ZS",
-   "day_pct": 0.05778885128853495,
+   "day_pct": -0.07253463732681331,
    "since_pct": null
   },
   {
    "ticker": "RDDT",
-   "day_pct": 0.07271461255346656,
+   "day_pct": 0.05197514836795247,
    "since_pct": null
   },
   {
-   "ticker": "MP",
-   "day_pct": 0.05753012048192763,
+   "ticker": "XRX",
+   "day_pct": 0.42666666666666675,
    "since_pct": null
-  },
-  {
-   "ticker": "IONQ",
-   "day_pct": 0.11104387291981843,
-   "since_pct": null
-  },
-  {
-   "ticker": "OKTA",
-   "day_pct": 0.052216007895850014,
-   "since_pct": null
-  },
-  {
-   "ticker": "HUT",
-   "day_pct": 0.0644570286475683,
-   "since_pct": 0.08083882969727707
-  },
-  {
-   "ticker": "TTD",
-   "day_pct": 0.05657805044308106,
-   "since_pct": 0.035404141616566465
   },
   {
    "ticker": "ANET",
-   "day_pct": 0.029726407793508436,
-   "since_pct": 0.16826774093585373
+   "day_pct": 0.01984969053934571,
+   "since_pct": 0.19145749406053092
+  },
+  {
+   "ticker": "GME",
+   "day_pct": -0.05193653756416239,
+   "since_pct": -0.023221153846153864
+  },
+  {
+   "ticker": "RBLX",
+   "day_pct": 0.0860125260960336,
+   "since_pct": 0.09010896898575016
+  },
+  {
+   "ticker": "RH",
+   "day_pct": -0.07107682206172028,
+   "since_pct": -0.12209121936084377
   },
   {
    "ticker": "IEP",
-   "day_pct": 0.29439252336448596,
-   "since_pct": -0.10064935064935066
+   "day_pct": -0.11913357400722024,
+   "since_pct": -0.20779220779220786
   },
   {
    "ticker": "LSCC",
-   "day_pct": 0.020566828407587057,
-   "since_pct": 0.2040723393182411
+   "day_pct": 0.02695985736668649,
+   "since_pct": 0.2365339578454333
   },
   {
    "ticker": "GNRC",
-   "day_pct": 0.0223228017752779,
-   "since_pct": 0.13449066172526458
+   "day_pct": -0.018095852138405366,
+   "since_pct": 0.11396108645828251
   },
   {
    "ticker": "CTRI",
-   "day_pct": 0.019152404237978926,
-   "since_pct": 0.12861010830324915
+   "day_pct": 0.014794082367053152,
+   "since_pct": 0.14530685920577602
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 13.13,
-   "day_pct": 0.04123711340206193,
+   "price": 13.06,
+   "day_pct": -0.005331302361005319,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 204.26,
-   "day_pct": 0.04856262833675551,
+   "price": 207.04,
+   "day_pct": 0.013610104768432496,
    "stance": "Bearish"
   }
  ],
