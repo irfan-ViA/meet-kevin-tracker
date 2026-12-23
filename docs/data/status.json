@@ -1,122 +1,185 @@
 {
- "run_at": "2026-12-23T05:53:28Z",
- "price_date": "2026-12-21",
- "latest_video": "2026-12-17",
- "new_videos": [],
- "new_calls": [],
+ "run_at": "2026-12-23T18:57:52Z",
+ "price_date": "2026-12-23",
+ "latest_video": "2026-12-22",
+ "new_videos": [
+  {
+   "title": "Trump JUST f**k'd stocks",
+   "video_id": "8AMAF-KrsBI",
+   "calls": 3
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "NVDA",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "QQQ",
+   "stance": "Bought"
+  },
+  {
+   "ticker": "ASML",
+   "stance": "Neutral"
+  }
+ ],
  "big_moves": [
   {
    "ticker": "LDI",
-   "day_pct": -0.054913294797687806,
+   "day_pct": 0.11253822629969412,
+   "since_pct": null
+  },
+  {
+   "ticker": "MRVL",
+   "day_pct": -0.07958890794739859,
+   "since_pct": null
+  },
+  {
+   "ticker": "AMD",
+   "day_pct": -0.05348160177446826,
    "since_pct": null
   },
   {
    "ticker": "NBIS",
-   "day_pct": -0.06404822454554016,
+   "day_pct": -0.05665693871389765,
    "since_pct": null
   },
   {
-   "ticker": "F",
-   "day_pct": 0.053962900505902134,
+   "ticker": "LITE",
+   "day_pct": -0.08133279131217519,
+   "since_pct": null
+  },
+  {
+   "ticker": "VRT",
+   "day_pct": -0.055823251999179924,
    "since_pct": null
   },
   {
    "ticker": "TEM",
-   "day_pct": 0.05183872396987166,
+   "day_pct": -0.06050688008986227,
    "since_pct": null
   },
   {
-   "ticker": "NET",
-   "day_pct": 0.06181468932582779,
+   "ticker": "CBRS",
+   "day_pct": -0.08006790210779458,
    "since_pct": null
   },
   {
-   "ticker": "CLSK",
-   "day_pct": -0.07090909090909081,
+   "ticker": "NVTS",
+   "day_pct": -0.10942455242966764,
    "since_pct": null
   },
   {
-   "ticker": "BTDR",
-   "day_pct": -0.09037900874635574,
+   "ticker": "SNDK",
+   "day_pct": -0.059358737071311785,
    "since_pct": null
   },
   {
-   "ticker": "CORZ",
-   "day_pct": -0.053511705685618804,
+   "ticker": "PLAY",
+   "day_pct": 0.12836970474967901,
    "since_pct": null
   },
   {
-   "ticker": "APLD",
-   "day_pct": -0.07253463732681331,
+   "ticker": "SOXL",
+   "day_pct": -0.12658227848101267,
    "since_pct": null
   },
   {
-   "ticker": "RDDT",
-   "day_pct": 0.05192878338278928,
+   "ticker": "IREN",
+   "day_pct": -0.08444444444444443,
+   "since_pct": null
+  },
+  {
+   "ticker": "FUN",
+   "day_pct": -0.059561128526645746,
+   "since_pct": null
+  },
+  {
+   "ticker": "RKLB",
+   "day_pct": -0.06937172774869105,
+   "since_pct": null
+  },
+  {
+   "ticker": "HTZ",
+   "day_pct": -0.05192307692307696,
+   "since_pct": null
+  },
+  {
+   "ticker": "ARM",
+   "day_pct": -0.06149492900608511,
+   "since_pct": null
+  },
+  {
+   "ticker": "MSTR",
+   "day_pct": 0.05001724732666446,
    "since_pct": null
   },
   {
    "ticker": "XRX",
-   "day_pct": 0.42666666666666675,
+   "day_pct": 0.14953271028037385,
+   "since_pct": null
+  },
+  {
+   "ticker": "MP",
+   "day_pct": 0.24462740720066978,
+   "since_pct": null
+  },
+  {
+   "ticker": "IONQ",
+   "day_pct": -0.14849572177753234,
+   "since_pct": null
+  },
+  {
+   "ticker": "LRCX",
+   "day_pct": -0.0644587453565636,
+   "since_pct": null
+  },
+  {
+   "ticker": "HUT",
+   "day_pct": -0.061492929957250975,
    "since_pct": null
   },
   {
    "ticker": "ANET",
-   "day_pct": 0.019761273209549124,
-   "since_pct": 0.19135419894638983
-  },
-  {
-   "ticker": "GME",
-   "day_pct": -0.05179654689687352,
-   "since_pct": -0.023076923076923106
-  },
-  {
-   "ticker": "RBLX",
-   "day_pct": 0.08670842032011139,
-   "since_pct": 0.09080748812517458
+   "day_pct": -0.0014306151645206988,
+   "since_pct": 0.18964982956306176
   },
   {
    "ticker": "RH",
-   "day_pct": -0.07206172028890345,
-   "since_pct": -0.12302202916537375
+   "day_pct": -0.010348487528745842,
+   "since_pct": -0.13209742475954067
   },
   {
    "ticker": "IEP",
-   "day_pct": -0.11913357400722024,
-   "since_pct": -0.20779220779220786
+   "day_pct": 0.014344262295082011,
+   "since_pct": -0.1964285714285714
   },
   {
    "ticker": "LSCC",
-   "day_pct": 0.02695985736668649,
-   "since_pct": 0.2365339578454333
-  },
-  {
-   "ticker": "GNRC",
-   "day_pct": -0.01813883516011172,
-   "since_pct": 0.11391232262154394
+   "day_pct": -0.03827335858585856,
+   "since_pct": 0.18920765027322406
   },
   {
    "ticker": "CTRI",
-   "day_pct": 0.015593762495001773,
-   "since_pct": 0.1462093862815883
+   "day_pct": -0.0015748031496062298,
+   "since_pct": 0.14440433212996395
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 13.06,
-   "day_pct": -0.005331302361005319,
+   "price": 13.1421,
+   "day_pct": 0.0062863705972433515,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 207.04,
-   "day_pct": 0.013610104768432496,
+   "price": 207.56,
+   "day_pct": 0.002511591962905735,
    "stance": "Bearish"
   }
  ],
  "errors": [
-  "No transcript yet: 8AMAF-KrsBI",
   "No price for: HXSCL, ALTS, DBRN, TMHC"
  ],
  "skipped_ids": [
@@ -124,13 +187,11 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
-  "videos page: HTTP 200, 1395860 chars",
+  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini failed for 8AMAF-KrsBI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for 8AMAF-KrsBI: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for 8AMAF-KrsBI: ERROR: [youtube] 8AMAF-KrsBI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for 8AMAF-KrsBI (RuntimeError); will retry",
+  "Gemini gemini-3.8-flash took 153s; tokens in 33470, out 230, total 35295",
+  "Gemini transcript OK for 8AMAF-KrsBI: 972 chars",
+  "read 8AMAF-KrsBI: 3 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",

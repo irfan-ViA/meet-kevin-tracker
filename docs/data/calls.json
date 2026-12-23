@@ -14181,5 +14181,44 @@
   "at_seconds": 1488,
   "what_he_said": "Says he analyzed Lattice Semi over the summer and bought the stock during his livestreams; it is now taking off.",
   "link": "https://www.youtube.com/watch?v=OqxGWzwke4k&t=1488s"
+ },
+ {
+  "id": "c1092",
+  "ticker": "NVDA",
+  "stance": "Neutral",
+  "owns": "Not stated",
+  "video_date": "2026-12-22",
+  "video_title": "Trump JUST f**k'd stocks",
+  "video_id": "8AMAF-KrsBI",
+  "at": "0:59",
+  "at_seconds": 59,
+  "what_he_said": "Describes allegations that China got advanced Nvidia chips via subsidiaries and the stricter export rules that followed.",
+  "link": "https://www.youtube.com/watch?v=8AMAF-KrsBI&t=59s"
+ },
+ {
+  "id": "c1093",
+  "ticker": "ASML",
+  "stance": "Neutral",
+  "owns": "Not stated",
+  "video_date": "2026-12-22",
+  "video_title": "Trump JUST f**k'd stocks",
+  "video_id": "8AMAF-KrsBI",
+  "at": "6:01",
+  "at_seconds": 361,
+  "what_he_said": "Explains China's EUV access ban and alleged theft of ASML technology by Chinese workers in the Netherlands.",
+  "link": "https://www.youtube.com/watch?v=8AMAF-KrsBI&t=361s"
+ },
+ {
+  "id": "c1094",
+  "ticker": "QQQ",
+  "stance": "Bought",
+  "owns": "Not stated",
+  "video_date": "2026-12-22",
+  "video_title": "Trump JUST f**k'd stocks",
+  "video_id": "8AMAF-KrsBI",
+  "at": "17:28",
+  "at_seconds": 1048,
+  "what_he_said": "Believes the market bottomed at a 607 double-bottom and previously sent an alert to buy QQQ under $630.",
+  "link": "https://www.youtube.com/watch?v=8AMAF-KrsBI&t=1048s"
  }
 ]
