@@ -1,153 +1,90 @@
 {
- "run_at": "2026-12-24T05:57:13Z",
- "price_date": "2026-12-23",
+ "run_at": "2026-12-24T18:41:28Z",
+ "price_date": "2026-12-24",
  "latest_video": "2026-12-22",
  "new_videos": [],
  "new_calls": [],
  "big_moves": [
   {
-   "ticker": "LDI",
-   "day_pct": 0.07951070336391419,
-   "since_pct": null
-  },
-  {
-   "ticker": "NBIS",
-   "day_pct": -0.06380195229948682,
-   "since_pct": null
-  },
-  {
-   "ticker": "LITE",
-   "day_pct": -0.08117250791254094,
-   "since_pct": null
-  },
-  {
-   "ticker": "VRT",
-   "day_pct": -0.06853598523682591,
-   "since_pct": null
-  },
-  {
-   "ticker": "CBRS",
-   "day_pct": -0.09541660772386473,
-   "since_pct": null
-  },
-  {
-   "ticker": "SMCI",
-   "day_pct": 0.054657428791377916,
-   "since_pct": null
-  },
-  {
-   "ticker": "NVTS",
-   "day_pct": -0.08567774936061379,
-   "since_pct": null
-  },
-  {
-   "ticker": "SNDK",
-   "day_pct": -0.05998911268372342,
+   "ticker": "PLAY",
+   "day_pct": 0.07885714285714274,
    "since_pct": null
   },
   {
    "ticker": "IREN",
-   "day_pct": -0.08592592592592596,
+   "day_pct": 0.08616600790513829,
    "since_pct": null
   },
   {
-   "ticker": "RKLB",
-   "day_pct": -0.07984293193717273,
-   "since_pct": null
-  },
-  {
-   "ticker": "HTZ",
-   "day_pct": -0.07591093117408898,
-   "since_pct": null
-  },
-  {
-   "ticker": "ARM",
-   "day_pct": -0.05106490872210945,
+   "ticker": "FUN",
+   "day_pct": 0.06562847608453826,
    "since_pct": null
   },
   {
    "ticker": "CLSK",
-   "day_pct": -0.06457925636007833,
+   "day_pct": 0.06438631790744465,
    "since_pct": null
   },
   {
    "ticker": "BTDR",
-   "day_pct": -0.06730769230769229,
+   "day_pct": 0.11650485436893221,
    "since_pct": null
   },
   {
-   "ticker": "APLD",
-   "day_pct": -0.061511423550087985,
-   "since_pct": null
-  },
-  {
-   "ticker": "NVDL",
-   "day_pct": -0.09401709401709402,
+   "ticker": "MSTR",
+   "day_pct": 0.07311512782934382,
    "since_pct": null
   },
   {
    "ticker": "XRX",
-   "day_pct": -0.06400000000000006,
+   "day_pct": 0.11965811965811968,
    "since_pct": null
-  },
-  {
-   "ticker": "MP",
-   "day_pct": 0.1395478649176667,
-   "since_pct": null
-  },
-  {
-   "ticker": "IONQ",
-   "day_pct": -0.09743306651945882,
-   "since_pct": null
-  },
-  {
-   "ticker": "HUT",
-   "day_pct": -0.061821769154883244,
-   "since_pct": null
-  },
-  {
-   "ticker": "ANET",
-   "day_pct": -0.018944812936229183,
-   "since_pct": 0.16878421650655917
   },
   {
    "ticker": "RH",
-   "day_pct": -0.0061914027949760975,
-   "since_pct": -0.1284517530251318
+   "day_pct": 0.004333981956483157,
+   "since_pct": -0.11922122246354316
   },
   {
    "ticker": "IEP",
-   "day_pct": 0.017021276595744705,
-   "since_pct": -0.22402597402597402
+   "day_pct": 0.08786610878661083,
+   "since_pct": -0.15584415584415579
   },
   {
    "ticker": "LSCC",
-   "day_pct": -0.018571886007044403,
-   "since_pct": 0.19633099141295873
+   "day_pct": 0.00815660685154973,
+   "since_pct": 0.20608899297423888
+  },
+  {
+   "ticker": "GNRC",
+   "day_pct": 0.0640991471215353,
+   "since_pct": 0.16813770907495007
   },
   {
    "ticker": "CTRI",
-   "day_pct": -0.004330708661417271,
-   "since_pct": 0.14124548736462095
+   "day_pct": 0.0007821666014860007,
+   "since_pct": 0.15478339350180503
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 12.98,
-   "day_pct": -0.006125574272588086,
+   "price": 13.36,
+   "day_pct": 0.004133784291619591,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 205.75,
-   "day_pct": -0.006230680061823812,
+   "price": 208.16,
+   "day_pct": 0.0015878362122887513,
    "stance": "Bearish"
   }
  ],
  "errors": [
-  "No transcript yet: V8DDowv_UqI",
-  "No transcript yet: V90J7wOXENo",
+  "No transcript yet: SANTA CLAUSE IS COMING",
+  "No transcript yet: TRUMP JUST DOUBLE TACO'd!!!",
+  "No transcript yet: Tom Lee JUST Rugged $118 MILLION",
+  "No transcript yet: **Special Course Member Livestream* [Christmas Surprise]",
   "No price for: HXSCL, ALTS, DBRN, TMHC"
  ],
  "skipped_ids": [
@@ -155,17 +92,24 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
-  "videos page: HTTP 200, 1395256 chars",
+  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini failed for V8DDowv_UqI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for V8DDowv_UqI: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for V8DDowv_UqI: ERROR: [youtube] V8DDowv_UqI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for V8DDowv_UqI (RuntimeError); will retry",
+  "Gemini failed for nEtmJm-J9Lc: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for nEtmJm-J9Lc: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for nEtmJm-J9Lc: ERROR: [youtube] nEtmJm-J9Lc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for nEtmJm-J9Lc (RuntimeError); will retry",
   "Gemini failed for V90J7wOXENo: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
   "transcript-api failed for V90J7wOXENo: RequestBlocked; trying yt-dlp",
   "yt-dlp failed for V90J7wOXENo: ERROR: [youtube] V90J7wOXENo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for V90J7wOXENo (RuntimeError); will retry",
+  "Gemini failed for V8DDowv_UqI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for V8DDowv_UqI: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for V8DDowv_UqI: ERROR: [youtube] V8DDowv_UqI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for V8DDowv_UqI (RuntimeError); will retry",
+  "Gemini failed for mUh-9XAFX00: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
+  "transcript-api failed for mUh-9XAFX00: RequestBlocked; trying yt-dlp",
+  "yt-dlp failed for mUh-9XAFX00: ERROR: [youtube] mUh-9XAFX00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
+  "transcript not ready for mUh-9XAFX00 (RuntimeError); will retry",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
