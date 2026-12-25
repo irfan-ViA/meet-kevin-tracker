@@ -14220,5 +14220,31 @@
   "at_seconds": 1048,
   "what_he_said": "Believes the market bottomed at a 607 double-bottom and previously sent an alert to buy QQQ under $630.",
   "link": "https://www.youtube.com/watch?v=8AMAF-KrsBI&t=1048s"
+ },
+ {
+  "id": "c1095",
+  "ticker": "QQQ",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-23",
+  "video_title": "TRUMP JUST DOUBLE TACO'd!!!",
+  "video_id": "V90J7wOXENo",
+  "at": "2:58",
+  "at_seconds": 178,
+  "what_he_said": "He calls the QQQ breakout above 675 very bullish price action, with the Nasdaq 100 up about eight points.",
+  "link": "https://www.youtube.com/watch?v=V90J7wOXENo&t=178s"
+ },
+ {
+  "id": "c1096",
+  "ticker": "QQQ",
+  "stance": "Bought",
+  "owns": "Not stated",
+  "video_date": "2026-12-23",
+  "video_title": "TRUMP JUST DOUBLE TACO'd!!!",
+  "video_id": "V90J7wOXENo",
+  "at": "15:26",
+  "at_seconds": 926,
+  "what_he_said": "When QQQ traded around $630 he said it was likely the last chance to buy, noting we bought the dip.",
+  "link": "https://www.youtube.com/watch?v=V90J7wOXENo&t=926s"
  }
 ]
