@@ -1,9 +1,42 @@
 {
- "run_at": "2026-12-25T18:41:08Z",
- "price_date": "2026-12-24",
- "latest_video": "2026-12-23",
- "new_videos": [],
- "new_calls": [],
+ "run_at": "2026-12-26T05:45:14Z",
+ "price_date": "2026-12-25",
+ "latest_video": "2026-12-25",
+ "new_videos": [
+  {
+   "title": "SANTA CLAUSE IS COMING",
+   "video_id": "nEtmJm-J9Lc",
+   "calls": 4
+  },
+  {
+   "title": "Tom Lee JUST Rugged $118 MILLION",
+   "video_id": "V8DDowv_UqI",
+   "calls": 2
+  },
+  {
+   "title": "i JUST sold $4.1 million...",
+   "video_id": "5VeiijF_HJI",
+   "calls": 1
+  }
+ ],
+ "new_calls": [
+  {
+   "ticker": "QQQ",
+   "stance": "Bought"
+  },
+  {
+   "ticker": "CRCL",
+   "stance": "Bearish"
+  },
+  {
+   "ticker": "AMZN",
+   "stance": "Neutral"
+  },
+  {
+   "ticker": "BMNR",
+   "stance": "Bearish"
+  }
+ ],
  "big_moves": [
   {
    "ticker": "PLAY",
@@ -81,10 +114,7 @@
   }
  ],
  "errors": [
-  "No transcript yet: SANTA CLAUSE IS COMING",
-  "No transcript yet: Tom Lee JUST Rugged $118 MILLION",
   "No transcript yet: **Special Course Member Livestream* [Christmas Surprise]",
-  "No transcript yet: i JUST sold $4.1 million...",
   "No price for: HXSCL, ALTS, DBRN, TMHC"
  ],
  "skipped_ids": [
@@ -94,22 +124,19 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini failed for nEtmJm-J9Lc: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for nEtmJm-J9Lc: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for nEtmJm-J9Lc: ERROR: [youtube] nEtmJm-J9Lc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for nEtmJm-J9Lc (RuntimeError); will retry",
-  "Gemini failed for V8DDowv_UqI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for V8DDowv_UqI: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for V8DDowv_UqI: ERROR: [youtube] V8DDowv_UqI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for V8DDowv_UqI (RuntimeError); will retry",
+  "Gemini gemini-3.8-flash took 319s; tokens in 66911, out 307, total 68377",
+  "Gemini transcript OK for nEtmJm-J9Lc: 1154 chars",
+  "read nEtmJm-J9Lc: 4 calls",
+  "Gemini gemini-3.8-flash took 193s; tokens in 23713, out 192, total 25067",
+  "Gemini transcript OK for V8DDowv_UqI: 781 chars",
+  "read V8DDowv_UqI: 2 calls",
   "Gemini failed for mUh-9XAFX00: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
   "transcript-api failed for mUh-9XAFX00: RequestBlocked; trying yt-dlp",
   "yt-dlp failed for mUh-9XAFX00: ERROR: [youtube] mUh-9XAFX00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
   "transcript not ready for mUh-9XAFX00 (RuntimeError); will retry",
-  "Gemini failed for 5VeiijF_HJI: gemini-3.8-flash-lite HTTP 404: models/gemini-3.8-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avail; gemini-3.7-flash-lite HTTP 404: models/gemini-3.7-flash-lite is not found for API version v1beta, or is no",
-  "transcript-api failed for 5VeiijF_HJI: RequestBlocked; trying yt-dlp",
-  "yt-dlp failed for 5VeiijF_HJI: ERROR: [youtube] 5VeiijF_HJI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d",
-  "transcript not ready for 5VeiijF_HJI (RuntimeError); will retry",
+  "Gemini gemini-3.7-flash took 84s; tokens in 39256, out 108, total 40056",
+  "Gemini transcript OK for 5VeiijF_HJI: 402 chars",
+  "read 5VeiijF_HJI: 1 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
