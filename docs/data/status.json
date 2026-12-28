@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-27T18:00:54Z",
+ "run_at": "2026-12-28T06:13:23Z",
  "price_date": "2026-12-25",
  "latest_video": "2026-12-25",
  "new_videos": [],
@@ -88,7 +88,8 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
+  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
+  "videos page: HTTP 200, 1395056 chars",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
