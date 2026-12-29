@@ -1,65 +1,9 @@
 {
- "run_at": "2026-12-28T22:22:03Z",
+ "run_at": "2026-12-29T06:58:50Z",
  "price_date": "2026-12-28",
  "latest_video": "2026-12-28",
- "new_videos": [
-  {
-   "title": "US ATTACKS CUBA",
-   "video_id": "A4MGUpmAajM",
-   "calls": 10
-  },
-  {
-   "title": "Why Trump JUST Bombed Cuba [Full Details]",
-   "video_id": "h0M2hC2mYQE",
-   "calls": 5
-  }
- ],
- "new_calls": [
-  {
-   "ticker": "NVDA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "META",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "AAPL",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "QQQ",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "TLT",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "APP",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "WMT",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "UI",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "TGT",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "COST",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "XOM",
-   "stance": "Neutral"
-  }
- ],
+ "new_videos": [],
+ "new_calls": [],
  "big_moves": [
   {
    "ticker": "MRNA",
@@ -136,12 +80,6 @@
  "log": [
   "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.8-flash took 40s; tokens in 76530, out 288, total 78316",
-  "Gemini transcript OK for A4MGUpmAajM: 958 chars",
-  "read A4MGUpmAajM: 10 calls",
-  "Gemini gemini-3.8-flash took 62s; tokens in 46688, out 172, total 48196",
-  "Gemini transcript OK for h0M2hC2mYQE: 677 chars",
-  "read h0M2hC2mYQE: 5 calls",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
