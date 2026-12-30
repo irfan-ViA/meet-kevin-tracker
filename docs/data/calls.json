@@ -14636,5 +14636,83 @@
   "at_seconds": 1033,
   "what_he_said": "Highlights a Supreme Court ruling letting Exxon sue Cuban state companies over seized assets.",
   "link": "https://www.youtube.com/watch?v=h0M2hC2mYQE&t=1033s"
+ },
+ {
+  "id": "c1127",
+  "ticker": "NVDA",
+  "stance": "Neutral",
+  "owns": "Not stated",
+  "video_date": "2026-12-29",
+  "video_title": "Nvidia Cheating Scandal JUST got CRAZIER",
+  "video_id": "h1zSmPgH3Eg",
+  "at": "1:25",
+  "at_seconds": 85,
+  "what_he_said": "Notes Nvidia's 2024 high of $125 has become a bottom signal, with the stock recently bottoming between $120 and $125.",
+  "link": "https://www.youtube.com/watch?v=h1zSmPgH3Eg&t=85s"
+ },
+ {
+  "id": "c1128",
+  "ticker": "LSCC",
+  "stance": "Neutral",
+  "owns": "Yes",
+  "video_date": "2026-12-29",
+  "video_title": "Nvidia Cheating Scandal JUST got CRAZIER",
+  "video_id": "h1zSmPgH3Eg",
+  "at": "16:53",
+  "at_seconds": 1013,
+  "what_he_said": "Says he has investment exposure to Lattice Semiconductor, noting it as a Semiconductor Industry Association board member's company.",
+  "link": "https://www.youtube.com/watch?v=h1zSmPgH3Eg&t=1013s"
+ },
+ {
+  "id": "c1129",
+  "ticker": "MRVL",
+  "stance": "Neutral",
+  "owns": "Yes",
+  "video_date": "2026-12-29",
+  "video_title": "Nvidia Cheating Scandal JUST got CRAZIER",
+  "video_id": "h1zSmPgH3Eg",
+  "at": "16:53",
+  "at_seconds": 1013,
+  "what_he_said": "Says he has investment exposure to Marvell, noting it as a Semiconductor Industry Association board member's company.",
+  "link": "https://www.youtube.com/watch?v=h1zSmPgH3Eg&t=1013s"
+ },
+ {
+  "id": "c1130",
+  "ticker": "NVDA",
+  "stance": "Neutral",
+  "owns": "Yes",
+  "video_date": "2026-12-29",
+  "video_title": "Nvidia Cheating Scandal JUST got CRAZIER",
+  "video_id": "h1zSmPgH3Eg",
+  "at": "16:53",
+  "at_seconds": 1013,
+  "what_he_said": "Says he has investment exposure to Nvidia, noting it as a Semiconductor Industry Association board member's company.",
+  "link": "https://www.youtube.com/watch?v=h1zSmPgH3Eg&t=1013s"
+ },
+ {
+  "id": "c1131",
+  "ticker": "NVDA",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-29",
+  "video_title": "Nvidia Cheating Scandal JUST got CRAZIER",
+  "video_id": "h1zSmPgH3Eg",
+  "at": "26:22",
+  "at_seconds": 1582,
+  "what_he_said": "Argues Nvidia is past its bottom, looks cheap, and that chip leasing will boost revenue as a new vertical.",
+  "link": "https://www.youtube.com/watch?v=h1zSmPgH3Eg&t=1582s"
+ },
+ {
+  "id": "c1132",
+  "ticker": "QQQ",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-29",
+  "video_title": "Nvidia Cheating Scandal JUST got CRAZIER",
+  "video_id": "h1zSmPgH3Eg",
+  "at": "26:52",
+  "at_seconds": 1612,
+  "what_he_said": "Reiterates optimism and stands by his earlier call that 630 on the Qs was a last chance to buy.",
+  "link": "https://www.youtube.com/watch?v=h1zSmPgH3Eg&t=1612s"
  }
 ]
