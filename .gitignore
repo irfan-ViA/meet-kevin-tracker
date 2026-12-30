@@ -4,3 +4,6 @@ android/app/build/
 android/local.properties
 __pycache__/
 *.apk
+*.jks
+*.p12
+*.keystore

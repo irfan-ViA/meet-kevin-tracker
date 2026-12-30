@@ -15,14 +15,18 @@ android {
         versionName = "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
     }
 
-    // A fixed key kept in the repo so every new build installs over the old one.
-    // It only identifies this personal app; it grants no access to anything.
+    // The signing key is not in this repo. The build workflow reads it from
+    // GitHub Actions secrets, so every new build still installs over the old one.
+    val keystorePath = System.getenv("ANDROID_KEYSTORE_PATH")
     signingConfigs {
         create("personal") {
-            storeFile = file("app-signing.jks")
-            storePassword = "meetkevin-tracker"
-            keyAlias = "meetkevin"
-            keyPassword = "meetkevin-tracker"
+            if (keystorePath != null) {
+                storeFile = file(keystorePath)
+                storeType = "PKCS12"
+                storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = "meetkevin"
+                keyPassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+            }
         }
     }
 
