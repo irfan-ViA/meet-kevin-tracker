@@ -1,40 +1,9 @@
 {
- "run_at": "2027-01-01T06:43:58Z",
+ "run_at": "2027-01-01T19:46:22Z",
  "price_date": "2026-12-31",
  "latest_video": "2026-12-31",
- "new_videos": [
-  {
-   "title": "wecUrVz6_E0",
-   "video_id": "wecUrVz6_E0",
-   "calls": 6
-  }
- ],
- "new_calls": [
-  {
-   "ticker": "NVDA",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "AVGO",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "MRVL",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "AMD",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "LITE",
-   "stance": "Bullish"
-  },
-  {
-   "ticker": "PLTR",
-   "stance": "Bullish"
-  }
- ],
+ "new_videos": [],
+ "new_calls": [],
  "big_moves": [
   {
    "ticker": "RRGB",
@@ -89,13 +58,8 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
-  "videos page: HTTP 200, 1394989 chars",
+  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.8-flash took 72s; tokens in 29622, out 255, total 31607",
-  "Gemini transcript OK for wecUrVz6_E0: 1070 chars",
-  "read wecUrVz6_E0: 6 calls",
-  "filled 1 missing titles",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
