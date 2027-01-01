@@ -15286,5 +15286,83 @@
   "at_seconds": 1166,
   "what_he_said": "Describes CXMT's Federal Register news as negative for Micron, which sold off as the news spread, without giving his own view.",
   "link": "https://www.youtube.com/watch?v=2hUmdNCeyt4&t=1166s"
+ },
+ {
+  "id": "c1177",
+  "ticker": "PLTR",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-31",
+  "video_title": "why i just SOLD stock",
+  "video_id": "wecUrVz6_E0",
+  "at": "4:56",
+  "at_seconds": 296,
+  "what_he_said": "Considers Palantir a good company because it is printing EPS and has positive free cash flow.",
+  "link": "https://www.youtube.com/watch?v=wecUrVz6_E0&t=296s"
+ },
+ {
+  "id": "c1178",
+  "ticker": "AVGO",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-31",
+  "video_title": "why i just SOLD stock",
+  "video_id": "wecUrVz6_E0",
+  "at": "9:31",
+  "at_seconds": 571,
+  "what_he_said": "Would rather have Broadcom exposure for AI since it trades around a 0.6 PEG ratio.",
+  "link": "https://www.youtube.com/watch?v=wecUrVz6_E0&t=571s"
+ },
+ {
+  "id": "c1179",
+  "ticker": "MRVL",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-31",
+  "video_title": "why i just SOLD stock",
+  "video_id": "wecUrVz6_E0",
+  "at": "14:19",
+  "at_seconds": 859,
+  "what_he_said": "Prefers a diversified hardware basket including Marvell, expecting it to benefit as AI leaders spend more.",
+  "link": "https://www.youtube.com/watch?v=wecUrVz6_E0&t=859s"
+ },
+ {
+  "id": "c1180",
+  "ticker": "LITE",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-31",
+  "video_title": "why i just SOLD stock",
+  "video_id": "wecUrVz6_E0",
+  "at": "14:19",
+  "at_seconds": 859,
+  "what_he_said": "Includes Lumentum in a diversified basket of AI hardware suppliers he expects to benefit from AI spending.",
+  "link": "https://www.youtube.com/watch?v=wecUrVz6_E0&t=859s"
+ },
+ {
+  "id": "c1181",
+  "ticker": "NVDA",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-31",
+  "video_title": "why i just SOLD stock",
+  "video_id": "wecUrVz6_E0",
+  "at": "14:19",
+  "at_seconds": 859,
+  "what_he_said": "Includes Nvidia in preferred AI hardware basket and warns against counting it out versus AMD in CPUs.",
+  "link": "https://www.youtube.com/watch?v=wecUrVz6_E0&t=859s"
+ },
+ {
+  "id": "c1182",
+  "ticker": "AMD",
+  "stance": "Bullish",
+  "owns": "Not stated",
+  "video_date": "2026-12-31",
+  "video_title": "why i just SOLD stock",
+  "video_id": "wecUrVz6_E0",
+  "at": "14:19",
+  "at_seconds": 859,
+  "what_he_said": "Includes AMD in preferred AI hardware basket, though acknowledges it is the current CPU race front-runner.",
+  "link": "https://www.youtube.com/watch?v=wecUrVz6_E0&t=859s"
  }
 ]

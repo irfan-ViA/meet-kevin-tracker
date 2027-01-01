@@ -1,120 +1,59 @@
 {
- "run_at": "2026-12-31T19:47:54Z",
+ "run_at": "2027-01-01T06:43:58Z",
  "price_date": "2026-12-31",
  "latest_video": "2026-12-31",
  "new_videos": [
   {
-   "title": "The Stock Market and Fed Fear",
-   "video_id": "numb06mVvls",
-   "calls": 11
-  },
-  {
-   "title": "It's Over | Tesla vs MKBHD.",
-   "video_id": "7fFLL89v4CU",
-   "calls": 1
-  },
-  {
-   "title": "The Trump Rug Pull is Back.",
-   "video_id": "0SdPYm0wzps",
+   "title": "wecUrVz6_E0",
+   "video_id": "wecUrVz6_E0",
    "calls": 6
-  },
-  {
-   "title": "ah crap",
-   "video_id": "2hUmdNCeyt4",
-   "calls": 2
   }
  ],
  "new_calls": [
   {
    "ticker": "NVDA",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "META",
-   "stance": "Bought"
-  },
-  {
-   "ticker": "AAPL",
-   "stance": "Bought"
-  },
-  {
-   "ticker": "QQQ",
-   "stance": "Neutral"
+   "stance": "Bullish"
   },
   {
    "ticker": "AVGO",
    "stance": "Bullish"
   },
   {
-   "ticker": "HOOD",
+   "ticker": "MRVL",
    "stance": "Bullish"
   },
   {
-   "ticker": "TSLA",
+   "ticker": "AMD",
    "stance": "Bullish"
   },
   {
-   "ticker": "S",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "MU",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "PLAY",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "RRGB",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "MSTR",
-   "stance": "Bearish"
-  },
-  {
-   "ticker": "NFLX",
+   "ticker": "LITE",
    "stance": "Bullish"
   },
   {
-   "ticker": "ADT",
-   "stance": "Neutral"
-  },
-  {
-   "ticker": "FCX",
-   "stance": "Neutral"
+   "ticker": "PLTR",
+   "stance": "Bullish"
   }
  ],
  "big_moves": [
   {
-   "ticker": "LDI",
-   "day_pct": -0.0625,
-   "since_pct": null
-  },
-  {
    "ticker": "RRGB",
-   "day_pct": -0.05167173252279633,
-   "since_pct": null
-  },
-  {
-   "ticker": "SOXL",
-   "day_pct": -0.0689328063241107,
+   "day_pct": -0.050151975683890626,
    "since_pct": null
   },
   {
    "ticker": "HTZ",
-   "day_pct": -0.09278688524590173,
+   "day_pct": -0.09071038251366126,
    "since_pct": null
   },
   {
    "ticker": "XRX",
-   "day_pct": -0.15328467153284686,
+   "day_pct": -0.12408759124087598,
    "since_pct": null
   },
   {
    "ticker": "JBLU",
-   "day_pct": -0.11194029850746268,
+   "day_pct": -0.13134328358208958,
    "since_pct": null
   },
   {
@@ -124,22 +63,22 @@
   },
   {
    "ticker": "FCX",
-   "day_pct": 0.12432740355786542,
+   "day_pct": 0.12532480511692978,
    "since_pct": 0.0
   }
  ],
  "watchlist": [
   {
    "ticker": "SOFI",
-   "price": 12.5178,
-   "day_pct": -0.014346456692913345,
+   "price": 12.65,
+   "day_pct": -0.00393700787401563,
    "stance": "Bullish"
   },
   {
    "ticker": "PLTR",
-   "price": 209.2,
-   "day_pct": -0.01747135074206274,
-   "stance": "Bearish"
+   "price": 210.54,
+   "day_pct": -0.011177907195190628,
+   "stance": "Bullish"
   }
  ],
  "errors": [
@@ -150,20 +89,13 @@
   "zYBATY2PPPE"
  ],
  "log": [
-  "feed: HTTP 200 for channel UCUvvj5lwue7PspotMDjk5UA",
+  "feed: HTTP 503 for channel UCUvvj5lwue7PspotMDjk5UA",
+  "videos page: HTTP 200, 1394989 chars",
   "feed: 15 videos (channel UCUvvj5lwue7PspotMDjk5UA)",
-  "Gemini gemini-3.8-flash took 60s; tokens in 76530, out 539, total 79222",
-  "Gemini transcript OK for numb06mVvls: 2127 chars",
-  "read numb06mVvls: 11 calls",
-  "Gemini gemini-3.8-flash took 24s; tokens in 40658, out 138, total 41800",
-  "Gemini transcript OK for 7fFLL89v4CU: 653 chars",
-  "read 7fFLL89v4CU: 1 calls",
-  "Gemini gemini-3.8-flash took 17s; tokens in 76530, out 436, total 76966",
-  "Gemini transcript OK for 0SdPYm0wzps: 1760 chars",
-  "read 0SdPYm0wzps: 6 calls",
-  "Gemini gemini-3.8-flash took 17s; tokens in 45452, out 156, total 47037",
-  "Gemini transcript OK for 2hUmdNCeyt4: 645 chars",
-  "read 2hUmdNCeyt4: 2 calls",
+  "Gemini gemini-3.8-flash took 72s; tokens in 29622, out 255, total 31607",
+  "Gemini transcript OK for wecUrVz6_E0: 1070 chars",
+  "read wecUrVz6_E0: 6 calls",
+  "filled 1 missing titles",
   "price HXSCL failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/HXSCL?range=1mo&interval=1d",
   "price ALTS failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/ALTS?range=1mo&interval=1d",
   "price DBRN failed: 404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/DBRN?range=1mo&interval=1d",
